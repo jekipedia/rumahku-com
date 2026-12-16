@@ -13,21 +13,20 @@ const PRESET = {
   },
   "model": "profile",
   "theme": "default",
-  "colorTheme": "Violaris",
+  "colorTheme": "chocolaris",
   "site": {
     "name": "rumahku.com",
     "locale": "id",
-    "tagline": "Wujudkan hunian impian dengan sentuhan arsitektur dan desain interior personal.",
+    "tagline": "Mewujudkan hunian impian melalui arsitektur dan desain interior berkarakter.",
     "seo": {
       "title": "Rumahku Studio | Arsitektur & Desain Interior oleh Rini Amarti",
-      "description": "Portofolio arsitektur dan desain interior hunian elegan, fungsional, dan bernilai estetika tinggi oleh Rini Amarti.",
+      "description": "Portofolio arsitektur dan desain interior hunian karya Rini Amarti di Rumahku Studio. Wujudkan rumah tinggal yang estetis, fungsional, dan nyaman.",
       "keywords": [
         "arsitektur hunian",
-        "desain interior",
-        "arsitek rumah",
-        "Rini Amarti",
-        "Rumahku Studio",
-        "renovasi rumah"
+        "desain interior rumah",
+        "arsitek rini amarti",
+        "rumahku studio",
+        "konsultan arsitek"
       ]
     }
   },
@@ -264,17 +263,17 @@ const PRESET = {
     {
       "id": "content",
       "sheet": "content",
-      "endpoint": "https://script.google.com/macros/s/AKfycbyjZnEvrHqIKshb0U6L9JAHqvwL9GzY4f3DucpZKjEOxa5d7yU9L4ijLGAT6aMLKXMn-g/exec",
+      "endpoint": "https://script.google.com/macros/s/AKfycbzMZkEpta3y82XXsaTk43t9hkLePArrDHiGOipjFAsaVaIaLILq-hYp5xIOJ9wimfSo/exec",
       "params": {
-        "apiKey": "CMSDBpTwZ5X4mUdtR5k0ocluiiplR2o0YM3W"
+        "apiKey": "CMSPctNHDrmoWIgsdL41pN2ejh5VS5EGfu6x"
       }
     },
     {
       "id": "homepage",
       "sheet": "homepage",
-      "endpoint": "https://script.google.com/macros/s/AKfycbyjZnEvrHqIKshb0U6L9JAHqvwL9GzY4f3DucpZKjEOxa5d7yU9L4ijLGAT6aMLKXMn-g/exec",
+      "endpoint": "https://script.google.com/macros/s/AKfycbzMZkEpta3y82XXsaTk43t9hkLePArrDHiGOipjFAsaVaIaLILq-hYp5xIOJ9wimfSo/exec",
       "params": {
-        "apiKey": "CMSDBpTwZ5X4mUdtR5k0ocluiiplR2o0YM3W"
+        "apiKey": "CMSPctNHDrmoWIgsdL41pN2ejh5VS5EGfu6x"
       }
     }
   ],
@@ -343,53 +342,48 @@ const PRESET = {
     },
     "content": {
       "hero": {
-        "Eyebrow": "Studio Arsitektur & Interior",
-        "Title": "Menciptakan Ruang Hidup yang Hangat, Elegan, dan Fungsional",
-        "Description": "Selamat datang di Rumahku Studio. Bersama Rini Amarti, kami merancang hunian yang mencerminkan karakter unik dan kenyamanan keluarga Anda.",
-        "Image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+        "Eyebrow": "Arsitektur & Desain Interior",
+        "Title": "Merancang Ruang yang Bernyawa untuk Hunian Impian Anda",
+        "Description": "Saya Rini Amarti, arsitek dan desainer interior di Rumahku Studio. Saya membantu Anda menciptakan rumah yang indah, fungsional, dan mencerminkan cerita personal Anda sekeluarga.",
         "CTA Label": "Konsultasi Desain",
         "CTA URL": "mailto:saya@rumahku.com"
       },
       "about": {
         "Title": "Tentang Rini Amarti & Rumahku Studio",
-        "Description": "Berbekal dedikasi di bidang arsitektur dan interior, Rini Amarti mendirikan Rumahku Studio untuk menjembatani visi pemilik rumah dengan karya arsitektur kontemporer yang estetik dan berkelanjutan. Setiap garis desain dirancang teliti demi kenyamanan maksimal para penghuninya.",
-        "Image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80"
+        "Description": "Bagi saya, hunian lebih dari sekadar struktur bangunan—ia adalah tempat bertumbuh, beristirahat, dan merajut memori. Melalui Rumahku Studio, saya menggabungkan keahlian tata ruang, pencahayaan alami, serta material berkualitas untuk menghasilkan karya arsitektur dan interior yang selaras dengan gaya hidup Anda."
       },
       "benefits": [
         {
-          "Title": "Desain Berpusat pada Personalitas",
-          "Description": "Setiap rancangan rumah disesuaikan dengan ritme harian, kebiasaan, dan preferensi gaya hidup Anda.",
-          "Image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80"
+          "Title": "Pendekatan Personal & Berkarakter",
+          "Description": "Setiap rancangan dikembangkan berdasar kebiasaan, preferensi gaya, dan kebutuhan spesifik setiap anggota keluarga Anda."
         },
         {
-          "Title": "Optimalisasi Ruang & Pencahayaan",
-          "Description": "Memaksimalkan sirkulasi udara alami dan pencahayaan matahari agar hunian senantiasa segar dan hemat energi.",
-          "Image": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=600&q=80"
+          "Title": "Keseimbangan Estetika & Fungsionalitas",
+          "Description": "Desain tidak hanya elok dipandang, tetapi juga memaksimalkan sirkulasi udara, pencahayaan alami, dan efisiensi ruang."
         },
         {
-          "Title": "Pendampingan Menyeluruh",
-          "Description": "Mulai dari sketsa konsep, visualisasi 3D, hingga pemilihan material interior terbaik untuk hasil akhir presisi.",
-          "Image": "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=600&q=80"
+          "Title": "Panduan dari Konsep hingga Realisasi",
+          "Description": "Mendampingi proses perencanaan tata ruang, pemilihan material interior, hingga pengawasan estetika akhir hunian."
         }
       ],
       "faq": [
         {
-          "Title": "Bagaimana alur awal proses konsultasi desain?",
-          "Description": "Kami memulai dengan sesi diskusi untuk memahami kebutuhan ruang, gaya yang diinginkan, serta anggaran proyek sebelum masuk ke tahap sketsa denah dan konsep."
+          "Title": "Layanan apa saja yang disediakan Rumahku Studio?",
+          "Description": "Kami melayani perencanaan desain arsitektur rumah tinggal baru, renovasi hunian, perancangan desain interior, hingga konsultasi pemilihan material dan tata letak perabot."
         },
         {
-          "Title": "Apakah melayani renovasi interior saja tanpa bangun dari nol?",
-          "Description": "Ya, kami melayani proyek desain interior parsial, renovasi tata ruang, maupun perancangan rumah tinggal secara menyeluruh."
+          "Title": "Bagaimana alur konsultasi awal?",
+          "Description": "Anda dapat menghubungi kami melalui formulir kontak atau email. Kami akan menjadwalkan sesi diskusi awal untuk mendengarkan kebutuhan, estimasi anggaran, serta visi hunian Anda."
         },
         {
-          "Title": "Apakah bisa melayani klien di luar kota?",
-          "Description": "Tentu saja, kami menyediakan layanan konsultasi dan perancangan desain secara daring dengan dokumentasi teknis yang lengkap dan jelas."
+          "Title": "Apakah bisa melayani proyek di luar kota?",
+          "Description": "Ya, kami dapat melayani konsultasi desain secara daring untuk proyek di berbagai wilayah di Indonesia, dengan opsi peninjauan lokasi sesuai kesepakatan."
         }
       ],
       "cta": {
-        "Title": "Siap Membangun Rumah Idaman Anda?",
-        "Description": "Diskusikan rencana dan inspirasi hunian Anda bersama kami hari ini.",
-        "CTA Label": "Hubungi Rini Amarti",
+        "Title": "Siap Mewujudkan Hunian Idaman Anda?",
+        "Description": "Mari diskusikan konsep rumah impian Anda bersama Rini Amarti di Rumahku Studio.",
+        "CTA Label": "Hubungi Saya Sekarang",
         "CTA URL": "mailto:saya@rumahku.com"
       }
     }
@@ -413,7 +407,7 @@ const PRESET = {
         {}
       ]
     },
-    "generatedAt": "2026-12-16T19:57:24.237Z"
+    "generatedAt": "2026-12-16T20:58:26.433Z"
   }
 };
 
@@ -606,10 +600,10 @@ registry.register("grid", () => ({ path: "@aio-ui/grid" }));
 registry.register("menu", () => ({ path: "@aio-ui/menu" }));
 registry.register("message", () => ({ path: "@aio-ui/message" }));
 registry.register("section", () => ({ path: "@aio-ui/section" }));
-const HOMEPAGE_QUERY = {"sheetName":"homepage","limit":100,"apiKey":"CMSDBpTwZ5X4mUdtR5k0ocluiiplR2o0YM3W"};
-const HOMEPAGE_SEED = {"prefix":"aio:rumahku-com:0.3.4:2026-12-16T19:57:24.237Z","ttlDays":1,"queries":[{"query":{"sheetName":"homepage","limit":100,"apiKey":"CMSDBpTwZ5X4mUdtR5k0ocluiiplR2o0YM3W"},"envelope":{"success":true,"message":"Data retrieved successfully.","data":[{"uuid":"rumahku-com-hero-001","key":"rumahku-com:hero:1","selector":"hero.split","order":1,"item":1,"eyebrow":"Studio Arsitektur & Interior","title":"Menciptakan Ruang Hidup yang Hangat, Elegan, dan Fungsional","description":"Selamat datang di Rumahku Studio. Bersama Rini Amarti, kami merancang hunian yang mencerminkan karakter unik dan kenyamanan keluarga Anda.","image":"https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80","ctaLabel":"Konsultasi Desain","ctaUrl":"mailto:saya@rumahku.com"},{"uuid":"rumahku-com-about-001","key":"rumahku-com:about:1","selector":"about.image-right","order":2,"item":1,"title":"Tentang Rini Amarti & Rumahku Studio","description":"Berbekal dedikasi di bidang arsitektur dan interior, Rini Amarti mendirikan Rumahku Studio untuk menjembatani visi pemilik rumah dengan karya arsitektur kontemporer yang estetik dan berkelanjutan. Setiap garis desain dirancang teliti demi kenyamanan maksimal para penghuninya.","image":"https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80"},{"uuid":"rumahku-com-benefits-001","key":"rumahku-com:benefits:1","selector":"benefits.grid","order":3,"item":1,"published":true,"title":"Desain Berpusat pada Personalitas","description":"Setiap rancangan rumah disesuaikan dengan ritme harian, kebiasaan, dan preferensi gaya hidup Anda.","image":"https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80"},{"uuid":"rumahku-com-benefits-002","key":"rumahku-com:benefits:2","selector":"benefits.grid","order":3,"item":2,"published":true,"title":"Optimalisasi Ruang & Pencahayaan","description":"Memaksimalkan sirkulasi udara alami dan pencahayaan matahari agar hunian senantiasa segar dan hemat energi.","image":"https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=600&q=80"},{"uuid":"rumahku-com-benefits-003","key":"rumahku-com:benefits:3","selector":"benefits.grid","order":3,"item":3,"published":true,"title":"Pendampingan Menyeluruh","description":"Mulai dari sketsa konsep, visualisasi 3D, hingga pemilihan material interior terbaik untuk hasil akhir presisi.","image":"https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=600&q=80"},{"uuid":"rumahku-com-faq-001","key":"rumahku-com:faq:1","selector":"faq.accordion","order":4,"item":1,"published":true,"title":"Bagaimana alur awal proses konsultasi desain?","description":"Kami memulai dengan sesi diskusi untuk memahami kebutuhan ruang, gaya yang diinginkan, serta anggaran proyek sebelum masuk ke tahap sketsa denah dan konsep."},{"uuid":"rumahku-com-faq-002","key":"rumahku-com:faq:2","selector":"faq.accordion","order":4,"item":2,"published":true,"title":"Apakah melayani renovasi interior saja tanpa bangun dari nol?","description":"Ya, kami melayani proyek desain interior parsial, renovasi tata ruang, maupun perancangan rumah tinggal secara menyeluruh."},{"uuid":"rumahku-com-faq-003","key":"rumahku-com:faq:3","selector":"faq.accordion","order":4,"item":3,"published":true,"title":"Apakah bisa melayani klien di luar kota?","description":"Tentu saja, kami menyediakan layanan konsultasi dan perancangan desain secara daring dengan dokumentasi teknis yang lengkap dan jelas."},{"uuid":"rumahku-com-cta-001","key":"rumahku-com:cta:1","selector":"cta.banner","order":5,"item":1,"title":"Siap Membangun Rumah Idaman Anda?","description":"Diskusikan rencana dan inspirasi hunian Anda bersama kami hari ini.","ctaLabel":"Hubungi Rini Amarti","ctaUrl":"mailto:saya@rumahku.com"}],"fields":[{"title":"UUID","type":"text"},{"title":"Key","type":"text"},{"title":"Selector","type":"text"},{"title":"Order","type":"number"},{"title":"Item","type":"number"},{"title":"Published","type":"checkbox"},{"title":"Target","type":"text"},{"title":"Eyebrow","type":"text"},{"title":"Title","type":"text"},{"title":"Description","type":"textarea"},{"title":"Image","type":"url"},{"title":"Value","type":"text"},{"title":"CTA Label","type":"text"},{"title":"CTA URL","type":"url"}],"meta":{"totalItems":9,"itemsPerPage":100,"currentPage":1,"totalPages":1,"links":{}}}}]};
+const HOMEPAGE_QUERY = {"sheetName":"homepage","limit":100,"apiKey":"CMSPctNHDrmoWIgsdL41pN2ejh5VS5EGfu6x"};
+const HOMEPAGE_SEED = {"prefix":"aio:rumahku-com:0.3.4:2026-12-16T20:58:26.433Z","ttlDays":1,"queries":[{"query":{"sheetName":"homepage","limit":100,"apiKey":"CMSPctNHDrmoWIgsdL41pN2ejh5VS5EGfu6x"},"envelope":{"success":true,"message":"Data retrieved successfully.","data":[{"uuid":"rumahku-com-hero-001","key":"rumahku-com:hero:1","selector":"hero.split","order":1,"item":1,"eyebrow":"Arsitektur & Desain Interior","title":"Merancang Ruang yang Bernyawa untuk Hunian Impian Anda","description":"Saya Rini Amarti, arsitek dan desainer interior di Rumahku Studio. Saya membantu Anda menciptakan rumah yang indah, fungsional, dan mencerminkan cerita personal Anda sekeluarga.","ctaLabel":"Konsultasi Desain","ctaUrl":"mailto:saya@rumahku.com"},{"uuid":"rumahku-com-about-001","key":"rumahku-com:about:1","selector":"about.image-right","order":2,"item":1,"title":"Tentang Rini Amarti & Rumahku Studio","description":"Bagi saya, hunian lebih dari sekadar struktur bangunan—ia adalah tempat bertumbuh, beristirahat, dan merajut memori. Melalui Rumahku Studio, saya menggabungkan keahlian tata ruang, pencahayaan alami, serta material berkualitas untuk menghasilkan karya arsitektur dan interior yang selaras dengan gaya hidup Anda."},{"uuid":"rumahku-com-benefits-001","key":"rumahku-com:benefits:1","selector":"benefits.grid","order":3,"item":1,"published":true,"title":"Pendekatan Personal & Berkarakter","description":"Setiap rancangan dikembangkan berdasar kebiasaan, preferensi gaya, dan kebutuhan spesifik setiap anggota keluarga Anda."},{"uuid":"rumahku-com-benefits-002","key":"rumahku-com:benefits:2","selector":"benefits.grid","order":3,"item":2,"published":true,"title":"Keseimbangan Estetika & Fungsionalitas","description":"Desain tidak hanya elok dipandang, tetapi juga memaksimalkan sirkulasi udara, pencahayaan alami, dan efisiensi ruang."},{"uuid":"rumahku-com-benefits-003","key":"rumahku-com:benefits:3","selector":"benefits.grid","order":3,"item":3,"published":true,"title":"Panduan dari Konsep hingga Realisasi","description":"Mendampingi proses perencanaan tata ruang, pemilihan material interior, hingga pengawasan estetika akhir hunian."},{"uuid":"rumahku-com-faq-001","key":"rumahku-com:faq:1","selector":"faq.accordion","order":4,"item":1,"published":true,"title":"Layanan apa saja yang disediakan Rumahku Studio?","description":"Kami melayani perencanaan desain arsitektur rumah tinggal baru, renovasi hunian, perancangan desain interior, hingga konsultasi pemilihan material dan tata letak perabot."},{"uuid":"rumahku-com-faq-002","key":"rumahku-com:faq:2","selector":"faq.accordion","order":4,"item":2,"published":true,"title":"Bagaimana alur konsultasi awal?","description":"Anda dapat menghubungi kami melalui formulir kontak atau email. Kami akan menjadwalkan sesi diskusi awal untuk mendengarkan kebutuhan, estimasi anggaran, serta visi hunian Anda."},{"uuid":"rumahku-com-faq-003","key":"rumahku-com:faq:3","selector":"faq.accordion","order":4,"item":3,"published":true,"title":"Apakah bisa melayani proyek di luar kota?","description":"Ya, kami dapat melayani konsultasi desain secara daring untuk proyek di berbagai wilayah di Indonesia, dengan opsi peninjauan lokasi sesuai kesepakatan."},{"uuid":"rumahku-com-cta-001","key":"rumahku-com:cta:1","selector":"cta.banner","order":5,"item":1,"title":"Siap Mewujudkan Hunian Idaman Anda?","description":"Mari diskusikan konsep rumah impian Anda bersama Rini Amarti di Rumahku Studio.","ctaLabel":"Hubungi Saya Sekarang","ctaUrl":"mailto:saya@rumahku.com"}],"fields":[{"title":"UUID","type":"text"},{"title":"Key","type":"text"},{"title":"Selector","type":"text"},{"title":"Order","type":"number"},{"title":"Item","type":"number"},{"title":"Published","type":"checkbox"},{"title":"Target","type":"text"},{"title":"Eyebrow","type":"text"},{"title":"Title","type":"text"},{"title":"Description","type":"textarea"},{"title":"Image","type":"url"},{"title":"Value","type":"text"},{"title":"CTA Label","type":"text"},{"title":"CTA URL","type":"url"}],"meta":{"totalItems":9,"itemsPerPage":100,"currentPage":1,"totalPages":1,"links":{}}}}]};
 homepageSeed(HOMEPAGE_SEED);
-const CACHE_PREFIX = "aio:rumahku-com:0.3.4:2026-12-16T19:57:24.237Z";
+const CACHE_PREFIX = "aio:rumahku-com:0.3.4:2026-12-16T20:58:26.433Z";
 const httpService = new HttpService({ url: PRESET.data[0].endpoint, cacheEnabled: true, cachePrefix: CACHE_PREFIX, cacheTtlDays: 1, delay: 0 });
 
 const pages = Object.fromEntries(PRESET.pages.map((page) => [page.id, page.content]));
@@ -621,29 +615,34 @@ const pages = Object.fromEntries(PRESET.pages.map((page) => [page.id, page.conte
  * a slow or failed source keeps the seed copy embedded in the AST.
  */
 const homepagePage = {
+  "div#menu": {
+    "builder": "menu",
+    "isRoot": true,
+    "content": []
+  },
   "section#hero": {
     "content": {
       "p.eyebrow": {
         "attrs": {
           "data-bind": "Eyebrow"
         },
-        "content": "Studio Arsitektur & Interior"
+        "content": "Arsitektur & Desain Interior"
       },
       "h1.title": {
         "attrs": {
           "data-bind": "Title"
         },
-        "content": "Menciptakan Ruang Hidup yang Hangat, Elegan, dan Fungsional"
+        "content": "Merancang Ruang yang Bernyawa untuk Hunian Impian Anda"
       },
       "p.description": {
         "attrs": {
           "data-bind": "Description"
         },
-        "content": "Selamat datang di Rumahku Studio. Bersama Rini Amarti, kami merancang hunian yang mencerminkan karakter unik dan kenyamanan keluarga Anda."
+        "content": "Saya Rini Amarti, arsitek dan desainer interior di Rumahku Studio. Saya membantu Anda menciptakan rumah yang indah, fungsional, dan mencerminkan cerita personal Anda sekeluarga."
       },
       "img.media": {
         "attrs": {
-          "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+          "src": "",
           "alt": "",
           "loading": "lazy",
           "data-bind-src": "Image"
@@ -675,11 +674,11 @@ const homepagePage = {
         "attrs": {
           "data-bind": "Description"
         },
-        "content": "Berbekal dedikasi di bidang arsitektur dan interior, Rini Amarti mendirikan Rumahku Studio untuk menjembatani visi pemilik rumah dengan karya arsitektur kontemporer yang estetik dan berkelanjutan. Setiap garis desain dirancang teliti demi kenyamanan maksimal para penghuninya."
+        "content": "Bagi saya, hunian lebih dari sekadar struktur bangunan—ia adalah tempat bertumbuh, beristirahat, dan merajut memori. Melalui Rumahku Studio, saya menggabungkan keahlian tata ruang, pencahayaan alami, serta material berkualitas untuk menghasilkan karya arsitektur dan interior yang selaras dengan gaya hidup Anda."
       },
       "img.media": {
         "attrs": {
-          "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80",
+          "src": "",
           "alt": "",
           "loading": "lazy",
           "data-bind-src": "Image"
@@ -696,17 +695,17 @@ const homepagePage = {
               "attrs": {
                 "data-bind": "Title"
               },
-              "content": "Desain Berpusat pada Personalitas"
+              "content": "Pendekatan Personal & Berkarakter"
             },
             "p.description": {
               "attrs": {
                 "data-bind": "Description"
               },
-              "content": "Setiap rancangan rumah disesuaikan dengan ritme harian, kebiasaan, dan preferensi gaya hidup Anda."
+              "content": "Setiap rancangan dikembangkan berdasar kebiasaan, preferensi gaya, dan kebutuhan spesifik setiap anggota keluarga Anda."
             },
             "img.media": {
               "attrs": {
-                "src": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80",
+                "src": "",
                 "alt": "",
                 "loading": "lazy",
                 "data-bind-src": "Image"
@@ -722,17 +721,17 @@ const homepagePage = {
               "attrs": {
                 "data-bind": "Title"
               },
-              "content": "Optimalisasi Ruang & Pencahayaan"
+              "content": "Keseimbangan Estetika & Fungsionalitas"
             },
             "p.description": {
               "attrs": {
                 "data-bind": "Description"
               },
-              "content": "Memaksimalkan sirkulasi udara alami dan pencahayaan matahari agar hunian senantiasa segar dan hemat energi."
+              "content": "Desain tidak hanya elok dipandang, tetapi juga memaksimalkan sirkulasi udara, pencahayaan alami, dan efisiensi ruang."
             },
             "img.media": {
               "attrs": {
-                "src": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=600&q=80",
+                "src": "",
                 "alt": "",
                 "loading": "lazy",
                 "data-bind-src": "Image"
@@ -748,17 +747,17 @@ const homepagePage = {
               "attrs": {
                 "data-bind": "Title"
               },
-              "content": "Pendampingan Menyeluruh"
+              "content": "Panduan dari Konsep hingga Realisasi"
             },
             "p.description": {
               "attrs": {
                 "data-bind": "Description"
               },
-              "content": "Mulai dari sketsa konsep, visualisasi 3D, hingga pemilihan material interior terbaik untuk hasil akhir presisi."
+              "content": "Mendampingi proses perencanaan tata ruang, pemilihan material interior, hingga pengawasan estetika akhir hunian."
             },
             "img.media": {
               "attrs": {
-                "src": "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=600&q=80",
+                "src": "",
                 "alt": "",
                 "loading": "lazy",
                 "data-bind-src": "Image"
@@ -778,16 +777,16 @@ const homepagePage = {
     },
     "content": [
       {
-        "title": "Bagaimana alur awal proses konsultasi desain?",
-        "description": "Kami memulai dengan sesi diskusi untuk memahami kebutuhan ruang, gaya yang diinginkan, serta anggaran proyek sebelum masuk ke tahap sketsa denah dan konsep."
+        "title": "Layanan apa saja yang disediakan Rumahku Studio?",
+        "description": "Kami melayani perencanaan desain arsitektur rumah tinggal baru, renovasi hunian, perancangan desain interior, hingga konsultasi pemilihan material dan tata letak perabot."
       },
       {
-        "title": "Apakah melayani renovasi interior saja tanpa bangun dari nol?",
-        "description": "Ya, kami melayani proyek desain interior parsial, renovasi tata ruang, maupun perancangan rumah tinggal secara menyeluruh."
+        "title": "Bagaimana alur konsultasi awal?",
+        "description": "Anda dapat menghubungi kami melalui formulir kontak atau email. Kami akan menjadwalkan sesi diskusi awal untuk mendengarkan kebutuhan, estimasi anggaran, serta visi hunian Anda."
       },
       {
-        "title": "Apakah bisa melayani klien di luar kota?",
-        "description": "Tentu saja, kami menyediakan layanan konsultasi dan perancangan desain secara daring dengan dokumentasi teknis yang lengkap dan jelas."
+        "title": "Apakah bisa melayani proyek di luar kota?",
+        "description": "Ya, kami dapat melayani konsultasi desain secara daring untuk proyek di berbagai wilayah di Indonesia, dengan opsi peninjauan lokasi sesuai kesepakatan."
       }
     ]
   },
@@ -797,13 +796,13 @@ const homepagePage = {
         "attrs": {
           "data-bind": "Title"
         },
-        "content": "Siap Membangun Rumah Idaman Anda?"
+        "content": "Siap Mewujudkan Hunian Idaman Anda?"
       },
       "p.description": {
         "attrs": {
           "data-bind": "Description"
         },
-        "content": "Diskusikan rencana dan inspirasi hunian Anda bersama kami hari ini."
+        "content": "Mari diskusikan konsep rumah impian Anda bersama Rini Amarti di Rumahku Studio."
       },
       "div.actions": {
         "content": {
@@ -813,7 +812,7 @@ const homepagePage = {
               "data-bind-href": "CTA URL",
               "data-bind": "CTA Label"
             },
-            "content": "Hubungi Rini Amarti"
+            "content": "Hubungi Saya Sekarang"
           }
         }
       }
@@ -912,7 +911,8 @@ const pageDefinitions = [
   {
     "route": "home",
     "requires": [
-      "accordion"
+      "accordion",
+      "menu"
     ]
   },
   {
