@@ -17,17 +17,17 @@ const PRESET = {
   "site": {
     "name": "rumahku.com",
     "locale": "id",
-    "tagline": "Merancang hunian hangat, fungsional, dan bernilai estetika tinggi bersama Rini Amarti.",
+    "tagline": "Mewujudkan hunian berkarakter melalui arsitektur dan desain interior fungsional.",
     "seo": {
-      "title": "Rumahku Studio | Arsitektur & Desain Interior oleh Rini Amarti",
-      "description": "Portofolio arsitektur dan desain interior hunian oleh Rini Amarti. Kami membantu mewujudkan rumah idaman yang nyaman, elegan, dan fungsional.",
+      "title": "Rumahku Studio | Arsitektur & Desain Interior Rini Amarti",
+      "description": "Studio arsitektur dan desain interior oleh Rini Amarti. Wujudkan hunian yang indah, nyaman, dan personal bersama rumahku.com.",
       "keywords": [
-        "arsitektur hunian",
-        "desain interior rumah",
+        "arsitektur",
+        "desain interior",
         "arsitek rumah",
         "Rini Amarti",
-        "Rumahku Studio",
-        "desain hunian idaman"
+        "rumahku.com",
+        "desain hunian"
       ]
     }
   },
@@ -71,13 +71,13 @@ const PRESET = {
         "section#hero": {
           "content": {
             "p.eyebrow": {
-              "content": "Arsitektur & Desain Interior"
+              "content": "Studio Arsitektur & Desain Interior"
             },
             "h1.title": {
-              "content": "Mewujudkan Ruang Tinggal yang Hangat dan Bermakna"
+              "content": "Merancang Ruang Hidup yang Hangat, Estetis, dan Bermakna"
             },
             "p.description": {
-              "content": "Selamat datang di Rumahku Studio. Bersama Rini Amarti, setiap sudut hunian dirancang dengan memadukan keindahan visual dan kenyamanan fungsional untuk keluarga Anda."
+              "content": "Bersama Rini Amarti di Rumahku Studio, kami membantu Anda mewujudkan hunian impian lewat perpaduan seni arsitektur dan tata ruang interior yang fungsional."
             },
             "img.media": {
               "attrs": {
@@ -100,10 +100,10 @@ const PRESET = {
         "section#about": {
           "content": {
             "h2.title": {
-              "content": "Tentang Rumahku Studio"
+              "content": "Tentang Rini Amarti & Rumahku Studio"
             },
             "p.description": {
-              "content": "Didirikan oleh Rini Amarti, Rumahku Studio hadir untuk mewujudkan hunian yang merefleksikan karakter dan kebutuhan setiap pemiliknya melalui sentuhan arsitektur kontemporer dan interior yang bersahaja."
+              "content": "Rumahku Studio lahir dari komitmen untuk menghadirkan hunian yang mencerminkan karakter pemiliknya. Setiap proyek dirancang dengan ketelitian arsitektural dan sensitivitas interior agar rumah menjadi tempat terbaik untuk beristirahat dan bertumbuh."
             },
             "img.media": {
               "attrs": {
@@ -116,7 +116,7 @@ const PRESET = {
         "section#benefits": {
           "content": {
             "p.eyebrow": {
-              "content": "Keunggulan Desain Kami"
+              "content": "Nilai Utama Kami"
             },
             "div#benefits": {
               "content": [
@@ -127,7 +127,7 @@ const PRESET = {
                         "content": "Desain Personalisasi"
                       },
                       "p.description": {
-                        "content": "Setiap rancangan disesuaikan sepenuhnya dengan gaya hidup, kebiasaan, serta preferensi estetika penghuni rumah."
+                        "content": "Rancangan yang dikustomisasi penuh sesuai gaya hidup, kebutuhan harian, dan preferensi estetika keluarga Anda."
                       },
                       "img.media": {
                         "attrs": {
@@ -142,10 +142,10 @@ const PRESET = {
                   "article.item": {
                     "content": {
                       "h3.title": {
-                        "content": "Efisiensi Ruang & Pencahayaan"
+                        "content": "Fungsional & Berkelanjutan"
                       },
                       "p.description": {
-                        "content": "Optimalisasi sirkulasi udara dan cahaya alami demi hunian yang sehat, hemat energi, dan nyaman ditinggali."
+                        "content": "Memaksimalkan pencahayaan alami, sirkulasi udara yang baik, dan efisiensi ruang demi kenyamanan jangka panjang."
                       },
                       "img.media": {
                         "attrs": {
@@ -160,10 +160,10 @@ const PRESET = {
                   "article.item": {
                     "content": {
                       "h3.title": {
-                        "content": "Eksplorasi Material Berkualitas"
+                        "content": "Pendampingan Menyeluruh"
                       },
                       "p.description": {
-                        "content": "Pemilihan material yang harmonis, tahan lama, dan berkarakter untuk menciptakan atmosfer ruang yang hangat."
+                        "content": "Mulai dari penyusunan konsep denah, visualisasi 3D, pemilihan material interior, hingga tahap realisasi."
                       },
                       "img.media": {
                         "attrs": {
@@ -181,7 +181,7 @@ const PRESET = {
         "section#faq": {
           "content": {
             "h2.title": {
-              "content": "Pertanyaan yang Sering Diajukan"
+              "content": "Pertanyaan Umum"
             },
             "div#faq": {
               "builder": "accordion",
@@ -192,16 +192,16 @@ const PRESET = {
               },
               "content": [
                 {
-                  "title": "Apa saja lingkup layanan yang disediakan?",
-                  "description": "Kami melayani perencanaan arsitektur bangunan baru, renovasi rumah tinggal, hingga perancangan interior ruangan secara lengkap."
+                  "title": "Bagaimana langkah awal memulai proyek bersama Rumahku Studio?",
+                  "description": "Kita akan memulai dengan konsultasi awal untuk membahas kebutuhan ruang, referensi desain, estimasi anggaran, dan jadwal pengerjaan."
                 },
                 {
-                  "title": "Bagaimana alur kerja sama proyek?",
-                  "description": "Proses dimulai dari sesi konsultasi awal, pengembangan konsep dan denah ruang, pembuatan visualisasi 3D, hingga penyusunan gambar kerja detail."
+                  "title": "Apakah melayani renovasi hunian yang sudah ada?",
+                  "description": "Ya, kami melayani proyek pembangunan hunian baru maupun renovasi tata ruang arsitektur dan interior rumah tinggal."
                 },
                 {
-                  "title": "Apakah melayani konsultasi di luar kota?",
-                  "description": "Ya, kami melayani proyek di berbagai wilayah melalui koordinasi desain secara daring dan jadwal survei berkala."
+                  "title": "Berapa lama proses perancangan desain berlangsung?",
+                  "description": "Waktu pengerjaan umumnya memakan waktu 4 hingga 8 minggu tergantung pada luasan bangunan dan kompleksitas rancangan."
                 }
               ]
             }
@@ -210,10 +210,10 @@ const PRESET = {
         "section#cta": {
           "content": {
             "h2.title": {
-              "content": "Siap Merancang Hunian Idaman Anda?"
+              "content": "Mari Diskusikan Hunian Impian Anda"
             },
             "p.description": {
-              "content": "Mari diskusikan kebutuhan dan visi rumah impian Anda bersama arsitek kami."
+              "content": "Konsultasikan gagasan dan rencana hunian Anda bersama arsitek Rini Amarti sekarang."
             },
             "div.actions": {
               "content": {
@@ -221,7 +221,7 @@ const PRESET = {
                   "attrs": {
                     "href": "/kontak"
                   },
-                  "content": "Hubungi Rini Amarti"
+                  "content": "Hubungi Kami"
                 }
               }
             }
@@ -403,17 +403,17 @@ const PRESET = {
     {
       "id": "content",
       "sheet": "content",
-      "endpoint": "https://script.google.com/macros/s/AKfycbwRAZVeG_OC1GODnn5cJ0a-4AI2RN6LCLxX0B4wMflWJXg6lNxfvNtg-Pp_vlIfjn1yiw/exec",
+      "endpoint": "https://script.google.com/macros/s/AKfycbyJh2YEJ6yN3AnOiQg1h-bxrDgV0spsEw6atTtRP7EYcMdKEUbnfxA36QcADn3RJYsiag/exec",
       "params": {
-        "apiKey": "CMS3_F87xmw2zA8TmtNjkV3OaaqPUj3pRCu2"
+        "apiKey": "CMSJNQA242cYULo5e02AlNuoxrpyfM3lXQYN"
       }
     },
     {
       "id": "homepage",
       "sheet": "homepage",
-      "endpoint": "https://script.google.com/macros/s/AKfycbwRAZVeG_OC1GODnn5cJ0a-4AI2RN6LCLxX0B4wMflWJXg6lNxfvNtg-Pp_vlIfjn1yiw/exec",
+      "endpoint": "https://script.google.com/macros/s/AKfycbyJh2YEJ6yN3AnOiQg1h-bxrDgV0spsEw6atTtRP7EYcMdKEUbnfxA36QcADn3RJYsiag/exec",
       "params": {
-        "apiKey": "CMS3_F87xmw2zA8TmtNjkV3OaaqPUj3pRCu2"
+        "apiKey": "CMSJNQA242cYULo5e02AlNuoxrpyfM3lXQYN"
       }
     }
   ],
@@ -436,7 +436,7 @@ const PRESET = {
         {}
       ]
     },
-    "generatedAt": "2026-12-17T22:49:17.215Z"
+    "generatedAt": "2026-12-17T23:33:31.126Z"
   }
 };
 
@@ -571,10 +571,10 @@ registry.register("grid", () => ({ path: "@aio-ui/grid" }));
 registry.register("menu", () => ({ path: "@aio-ui/menu" }));
 registry.register("message", () => ({ path: "@aio-ui/message" }));
 registry.register("section", () => ({ path: "@aio-ui/section" }));
-const HOMEPAGE_QUERY = {"sheetName":"homepage","limit":100,"apiKey":"CMS3_F87xmw2zA8TmtNjkV3OaaqPUj3pRCu2"};
-const HOMEPAGE_SEED = {"prefix":"aio:rumahku-com:0.3.4:2026-12-17T22:49:17.215Z","ttlDays":1,"queries":[{"query":{"sheetName":"homepage","limit":100,"apiKey":"CMS3_F87xmw2zA8TmtNjkV3OaaqPUj3pRCu2"},"envelope":{"success":true,"message":"Data retrieved successfully.","data":[{"uid":"h-001","component":"menu","name":"menu"},{"uid":"h-002","name":"hero","content":"h-002-c001, h-002-c002, h-002-c003, h-002-c004, h-002-c005"},{"uid":"h-002-c001","name":"eyebrow","text":"Arsitektur & Desain Interior"},{"uid":"h-002-c002","name":"title","text":"Mewujudkan Ruang Tinggal yang Hangat dan Bermakna"},{"uid":"h-002-c003","name":"description","text":"Selamat datang di Rumahku Studio. Bersama Rini Amarti, setiap sudut hunian dirancang dengan memadukan keindahan visual dan kenyamanan fungsional untuk keluarga Anda."},{"uid":"h-002-c004","name":"media"},{"uid":"h-002-c005","name":"actions","content":"h-002-c005-c001"},{"uid":"h-002-c005-c001","name":"action","text":"Lihat Portofolio"},{"uid":"h-003","name":"about","content":"h-003-c001, h-003-c002, h-003-c003"},{"uid":"h-003-c001","name":"title","text":"Tentang Rumahku Studio"},{"uid":"h-003-c002","name":"description","text":"Didirikan oleh Rini Amarti, Rumahku Studio hadir untuk mewujudkan hunian yang merefleksikan karakter dan kebutuhan setiap pemiliknya melalui sentuhan arsitektur kontemporer dan interior yang bersahaja."},{"uid":"h-003-c003","name":"media"},{"uid":"h-004","name":"benefits","content":"h-004-c001, h-004-c002"},{"uid":"h-004-c001","name":"eyebrow","text":"Keunggulan Desain Kami"},{"uid":"h-004-c002","name":"benefits","content":"h-004-c002-c001, h-004-c002-c002, h-004-c002-c003"},{"uid":"h-004-c002-c001","name":"item","content":"h-004-c002-c001-c001, h-004-c002-c001-c002, h-004-c002-c001-c003"},{"uid":"h-004-c002-c001-c001","name":"title","text":"Desain Personalisasi"},{"uid":"h-004-c002-c001-c002","name":"description","text":"Setiap rancangan disesuaikan sepenuhnya dengan gaya hidup, kebiasaan, serta preferensi estetika penghuni rumah."},{"uid":"h-004-c002-c001-c003","name":"media"},{"uid":"h-004-c002-c002","name":"item","content":"h-004-c002-c002-c001, h-004-c002-c002-c002, h-004-c002-c002-c003"},{"uid":"h-004-c002-c002-c001","name":"title","text":"Efisiensi Ruang & Pencahayaan"},{"uid":"h-004-c002-c002-c002","name":"description","text":"Optimalisasi sirkulasi udara dan cahaya alami demi hunian yang sehat, hemat energi, dan nyaman ditinggali."},{"uid":"h-004-c002-c002-c003","name":"media"},{"uid":"h-004-c002-c003","name":"item","content":"h-004-c002-c003-c001, h-004-c002-c003-c002, h-004-c002-c003-c003"},{"uid":"h-004-c002-c003-c001","name":"title","text":"Eksplorasi Material Berkualitas"},{"uid":"h-004-c002-c003-c002","name":"description","text":"Pemilihan material yang harmonis, tahan lama, dan berkarakter untuk menciptakan atmosfer ruang yang hangat."},{"uid":"h-004-c002-c003-c003","name":"media"},{"uid":"h-005","name":"faq","content":"h-005-c001, h-005-c002"},{"uid":"h-005-c001","name":"title","text":"Pertanyaan yang Sering Diajukan"},{"uid":"h-005-c002","component":"accordion","name":"faq","content":"h-005-c002-gc001, h-005-c002-gc002, h-005-c002-gc003"},{"uid":"h-005-c002-gc001","component":"accordion","name":"Apa saja lingkup layanan yang disediakan?","text":"Kami melayani perencanaan arsitektur bangunan baru, renovasi rumah tinggal, hingga perancangan interior ruangan secara lengkap."},{"uid":"h-005-c002-gc002","component":"accordion","name":"Bagaimana alur kerja sama proyek?","text":"Proses dimulai dari sesi konsultasi awal, pengembangan konsep dan denah ruang, pembuatan visualisasi 3D, hingga penyusunan gambar kerja detail."},{"uid":"h-005-c002-gc003","component":"accordion","name":"Apakah melayani konsultasi di luar kota?","text":"Ya, kami melayani proyek di berbagai wilayah melalui koordinasi desain secara daring dan jadwal survei berkala."},{"uid":"h-006","name":"cta","content":"h-006-c001, h-006-c002, h-006-c003"},{"uid":"h-006-c001","name":"title","text":"Siap Merancang Hunian Idaman Anda?"},{"uid":"h-006-c002","name":"description","text":"Mari diskusikan kebutuhan dan visi rumah impian Anda bersama arsitek kami."},{"uid":"h-006-c003","name":"actions","content":"h-006-c003-c001"},{"uid":"h-006-c003-c001","name":"action","text":"Hubungi Rini Amarti"}],"fields":[{"title":"uid","type":"text"},{"title":"component","type":"text"},{"title":"name","type":"text"},{"title":"text","type":"textarea"},{"title":"imageUrl","type":"url"},{"title":"content","type":"textarea"},{"title":"timestamp","type":"text"}],"meta":{"totalItems":38,"itemsPerPage":100,"currentPage":1,"totalPages":1,"links":{}}}}]};
+const HOMEPAGE_QUERY = {"sheetName":"homepage","limit":100,"apiKey":"CMSJNQA242cYULo5e02AlNuoxrpyfM3lXQYN"};
+const HOMEPAGE_SEED = {"prefix":"aio:rumahku-com:0.3.4:2026-12-17T23:33:31.126Z","ttlDays":1,"queries":[{"query":{"sheetName":"homepage","limit":100,"apiKey":"CMSJNQA242cYULo5e02AlNuoxrpyfM3lXQYN"},"envelope":{"success":true,"message":"Data retrieved successfully.","data":[{"uid":"h-001","component":"menu","name":"menu"},{"uid":"h-002","name":"hero","content":"h-002-c001, h-002-c002, h-002-c003, h-002-c004, h-002-c005"},{"uid":"h-002-c001","name":"eyebrow","text":"Studio Arsitektur & Desain Interior"},{"uid":"h-002-c002","name":"title","text":"Merancang Ruang Hidup yang Hangat, Estetis, dan Bermakna"},{"uid":"h-002-c003","name":"description","text":"Bersama Rini Amarti di Rumahku Studio, kami membantu Anda mewujudkan hunian impian lewat perpaduan seni arsitektur dan tata ruang interior yang fungsional."},{"uid":"h-002-c004","name":"media"},{"uid":"h-002-c005","name":"actions","content":"h-002-c005-c001"},{"uid":"h-002-c005-c001","name":"action","text":"Lihat Portofolio"},{"uid":"h-003","name":"about","content":"h-003-c001, h-003-c002, h-003-c003"},{"uid":"h-003-c001","name":"title","text":"Tentang Rini Amarti & Rumahku Studio"},{"uid":"h-003-c002","name":"description","text":"Rumahku Studio lahir dari komitmen untuk menghadirkan hunian yang mencerminkan karakter pemiliknya. Setiap proyek dirancang dengan ketelitian arsitektural dan sensitivitas interior agar rumah menjadi tempat terbaik untuk beristirahat dan bertumbuh."},{"uid":"h-003-c003","name":"media"},{"uid":"h-004","name":"benefits","content":"h-004-c001, h-004-c002"},{"uid":"h-004-c001","name":"eyebrow","text":"Nilai Utama Kami"},{"uid":"h-004-c002","name":"benefits","content":"h-004-c002-c001, h-004-c002-c002, h-004-c002-c003"},{"uid":"h-004-c002-c001","name":"item","content":"h-004-c002-c001-c001, h-004-c002-c001-c002, h-004-c002-c001-c003"},{"uid":"h-004-c002-c001-c001","name":"title","text":"Desain Personalisasi"},{"uid":"h-004-c002-c001-c002","name":"description","text":"Rancangan yang dikustomisasi penuh sesuai gaya hidup, kebutuhan harian, dan preferensi estetika keluarga Anda."},{"uid":"h-004-c002-c001-c003","name":"media"},{"uid":"h-004-c002-c002","name":"item","content":"h-004-c002-c002-c001, h-004-c002-c002-c002, h-004-c002-c002-c003"},{"uid":"h-004-c002-c002-c001","name":"title","text":"Fungsional & Berkelanjutan"},{"uid":"h-004-c002-c002-c002","name":"description","text":"Memaksimalkan pencahayaan alami, sirkulasi udara yang baik, dan efisiensi ruang demi kenyamanan jangka panjang."},{"uid":"h-004-c002-c002-c003","name":"media"},{"uid":"h-004-c002-c003","name":"item","content":"h-004-c002-c003-c001, h-004-c002-c003-c002, h-004-c002-c003-c003"},{"uid":"h-004-c002-c003-c001","name":"title","text":"Pendampingan Menyeluruh"},{"uid":"h-004-c002-c003-c002","name":"description","text":"Mulai dari penyusunan konsep denah, visualisasi 3D, pemilihan material interior, hingga tahap realisasi."},{"uid":"h-004-c002-c003-c003","name":"media"},{"uid":"h-005","name":"faq","content":"h-005-c001, h-005-c002"},{"uid":"h-005-c001","name":"title","text":"Pertanyaan Umum"},{"uid":"h-005-c002","component":"accordion","name":"faq","content":"h-005-c002-gc001, h-005-c002-gc002, h-005-c002-gc003"},{"uid":"h-005-c002-gc001","component":"accordion","name":"Bagaimana langkah awal memulai proyek bersama Rumahku Studio?","text":"Kita akan memulai dengan konsultasi awal untuk membahas kebutuhan ruang, referensi desain, estimasi anggaran, dan jadwal pengerjaan."},{"uid":"h-005-c002-gc002","component":"accordion","name":"Apakah melayani renovasi hunian yang sudah ada?","text":"Ya, kami melayani proyek pembangunan hunian baru maupun renovasi tata ruang arsitektur dan interior rumah tinggal."},{"uid":"h-005-c002-gc003","component":"accordion","name":"Berapa lama proses perancangan desain berlangsung?","text":"Waktu pengerjaan umumnya memakan waktu 4 hingga 8 minggu tergantung pada luasan bangunan dan kompleksitas rancangan."},{"uid":"h-006","name":"cta","content":"h-006-c001, h-006-c002, h-006-c003"},{"uid":"h-006-c001","name":"title","text":"Mari Diskusikan Hunian Impian Anda"},{"uid":"h-006-c002","name":"description","text":"Konsultasikan gagasan dan rencana hunian Anda bersama arsitek Rini Amarti sekarang."},{"uid":"h-006-c003","name":"actions","content":"h-006-c003-c001"},{"uid":"h-006-c003-c001","name":"action","text":"Hubungi Kami"}],"fields":[{"title":"uid","type":"text"},{"title":"component","type":"text"},{"title":"name","type":"text"},{"title":"text","type":"textarea"},{"title":"imageUrl","type":"url"},{"title":"content","type":"textarea"},{"title":"timestamp","type":"text"}],"meta":{"totalItems":38,"itemsPerPage":100,"currentPage":1,"totalPages":1,"links":{}}}}]};
 homepageSeed(HOMEPAGE_SEED);
-const CACHE_PREFIX = "aio:rumahku-com:0.3.4:2026-12-17T22:49:17.215Z";
+const CACHE_PREFIX = "aio:rumahku-com:0.3.4:2026-12-17T23:33:31.126Z";
 const httpService = new HttpService({ url: PRESET.data[0].endpoint, cacheEnabled: true, cachePrefix: CACHE_PREFIX, cacheTtlDays: 1, delay: 0 });
 
 const pages = Object.fromEntries(PRESET.pages.map((page) => [page.id, page.content]));
