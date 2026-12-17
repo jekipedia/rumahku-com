@@ -17,16 +17,17 @@ const PRESET = {
   "site": {
     "name": "rumahku.com",
     "locale": "id",
-    "tagline": "Mewujudkan hunian impian melalui arsitektur dan desain interior berkarakter.",
+    "tagline": "Merancang hunian hangat, fungsional, dan bernilai estetika tinggi bersama Rini Amarti.",
     "seo": {
       "title": "Rumahku Studio | Arsitektur & Desain Interior oleh Rini Amarti",
-      "description": "Portofolio arsitektur dan desain interior hunian karya Rini Amarti di Rumahku Studio. Wujudkan rumah tinggal yang estetis, fungsional, dan nyaman.",
+      "description": "Portofolio arsitektur dan desain interior hunian oleh Rini Amarti. Kami membantu mewujudkan rumah idaman yang nyaman, elegan, dan fungsional.",
       "keywords": [
         "arsitektur hunian",
         "desain interior rumah",
-        "arsitek rini amarti",
-        "rumahku studio",
-        "konsultan arsitek"
+        "arsitek rumah",
+        "Rini Amarti",
+        "Rumahku Studio",
+        "desain hunian idaman"
       ]
     }
   },
@@ -39,45 +40,58 @@ const PRESET = {
         "div#menu": {
           "builder": "menu",
           "isRoot": true,
-          "content": []
+          "config": {
+            "position": "top"
+          },
+          "content": {
+            "brand": {
+              "label": "rumahku.com",
+              "href": "/"
+            },
+            "navigations": [
+              {
+                "label": "Beranda",
+                "href": "/"
+              },
+              {
+                "label": "Layanan",
+                "href": "/layanan"
+              },
+              {
+                "label": "Portofolio",
+                "href": "/portofolio"
+              },
+              {
+                "label": "Kontak",
+                "href": "/kontak"
+              }
+            ]
+          }
         },
         "section#hero": {
           "content": {
             "p.eyebrow": {
-              "attrs": {
-                "data-bind": "Eyebrow"
-              },
-              "content": ""
+              "content": "Arsitektur & Desain Interior"
             },
             "h1.title": {
-              "attrs": {
-                "data-bind": "Title"
-              },
-              "content": "hero"
+              "content": "Mewujudkan Ruang Tinggal yang Hangat dan Bermakna"
             },
             "p.description": {
-              "attrs": {
-                "data-bind": "Description"
-              },
-              "content": ""
+              "content": "Selamat datang di Rumahku Studio. Bersama Rini Amarti, setiap sudut hunian dirancang dengan memadukan keindahan visual dan kenyamanan fungsional untuk keluarga Anda."
             },
             "img.media": {
               "attrs": {
                 "src": "",
-                "alt": "",
-                "loading": "lazy",
-                "data-bind-src": "Image"
+                "alt": ""
               }
             },
             "div.actions": {
               "content": {
                 "a.action": {
                   "attrs": {
-                    "href": "",
-                    "data-bind-href": "CTA URL",
-                    "data-bind": "CTA Label"
+                    "href": "/portofolio"
                   },
-                  "content": ""
+                  "content": "Lihat Portofolio"
                 }
               }
             }
@@ -86,94 +100,128 @@ const PRESET = {
         "section#about": {
           "content": {
             "h2.title": {
-              "attrs": {
-                "data-bind": "Title"
-              },
-              "content": "about"
+              "content": "Tentang Rumahku Studio"
             },
             "p.description": {
-              "attrs": {
-                "data-bind": "Description"
-              },
-              "content": ""
+              "content": "Didirikan oleh Rini Amarti, Rumahku Studio hadir untuk mewujudkan hunian yang merefleksikan karakter dan kebutuhan setiap pemiliknya melalui sentuhan arsitektur kontemporer dan interior yang bersahaja."
             },
             "img.media": {
               "attrs": {
                 "src": "",
-                "alt": "",
-                "loading": "lazy",
-                "data-bind-src": "Image"
+                "alt": ""
               }
             }
           }
         },
-        "div#benefits": {
-          "content": [
-            {
-              "article.item": {
-                "content": {
-                  "h3.title": {
-                    "attrs": {
-                      "data-bind": "Title"
-                    },
-                    "content": "benefits"
-                  },
-                  "p.description": {
-                    "attrs": {
-                      "data-bind": "Description"
-                    },
-                    "content": ""
-                  },
-                  "img.media": {
-                    "attrs": {
-                      "src": "",
-                      "alt": "",
-                      "loading": "lazy",
-                      "data-bind-src": "Image"
+        "section#benefits": {
+          "content": {
+            "p.eyebrow": {
+              "content": "Keunggulan Desain Kami"
+            },
+            "div#benefits": {
+              "content": [
+                {
+                  "article.item": {
+                    "content": {
+                      "h3.title": {
+                        "content": "Desain Personalisasi"
+                      },
+                      "p.description": {
+                        "content": "Setiap rancangan disesuaikan sepenuhnya dengan gaya hidup, kebiasaan, serta preferensi estetika penghuni rumah."
+                      },
+                      "img.media": {
+                        "attrs": {
+                          "src": "",
+                          "alt": ""
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "article.item": {
+                    "content": {
+                      "h3.title": {
+                        "content": "Efisiensi Ruang & Pencahayaan"
+                      },
+                      "p.description": {
+                        "content": "Optimalisasi sirkulasi udara dan cahaya alami demi hunian yang sehat, hemat energi, dan nyaman ditinggali."
+                      },
+                      "img.media": {
+                        "attrs": {
+                          "src": "",
+                          "alt": ""
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "article.item": {
+                    "content": {
+                      "h3.title": {
+                        "content": "Eksplorasi Material Berkualitas"
+                      },
+                      "p.description": {
+                        "content": "Pemilihan material yang harmonis, tahan lama, dan berkarakter untuk menciptakan atmosfer ruang yang hangat."
+                      },
+                      "img.media": {
+                        "attrs": {
+                          "src": "",
+                          "alt": ""
+                        }
+                      }
                     }
                   }
                 }
-              }
+              ]
             }
-          ]
+          }
         },
-        "div#faq": {
-          "builder": "accordion",
-          "isRoot": true,
-          "config": {
-            "appearance": "compact",
-            "autoClose": true
-          },
-          "content": [
-            {
-              "title": "faq",
-              "description": ""
+        "section#faq": {
+          "content": {
+            "h2.title": {
+              "content": "Pertanyaan yang Sering Diajukan"
+            },
+            "div#faq": {
+              "builder": "accordion",
+              "isRoot": true,
+              "config": {
+                "appearance": "compact",
+                "autoClose": true
+              },
+              "content": [
+                {
+                  "title": "Apa saja lingkup layanan yang disediakan?",
+                  "description": "Kami melayani perencanaan arsitektur bangunan baru, renovasi rumah tinggal, hingga perancangan interior ruangan secara lengkap."
+                },
+                {
+                  "title": "Bagaimana alur kerja sama proyek?",
+                  "description": "Proses dimulai dari sesi konsultasi awal, pengembangan konsep dan denah ruang, pembuatan visualisasi 3D, hingga penyusunan gambar kerja detail."
+                },
+                {
+                  "title": "Apakah melayani konsultasi di luar kota?",
+                  "description": "Ya, kami melayani proyek di berbagai wilayah melalui koordinasi desain secara daring dan jadwal survei berkala."
+                }
+              ]
             }
-          ]
+          }
         },
         "section#cta": {
           "content": {
             "h2.title": {
-              "attrs": {
-                "data-bind": "Title"
-              },
-              "content": "cta"
+              "content": "Siap Merancang Hunian Idaman Anda?"
             },
             "p.description": {
-              "attrs": {
-                "data-bind": "Description"
-              },
-              "content": ""
+              "content": "Mari diskusikan kebutuhan dan visi rumah impian Anda bersama arsitek kami."
             },
             "div.actions": {
               "content": {
                 "a.action": {
                   "attrs": {
-                    "href": "",
-                    "data-bind-href": "CTA URL",
-                    "data-bind": "CTA Label"
+                    "href": "/kontak"
                   },
-                  "content": ""
+                  "content": "Hubungi Rini Amarti"
                 }
               }
             }
@@ -192,17 +240,49 @@ const PRESET = {
         "div#menu": {
           "builder": "menu",
           "isRoot": true,
-          "content": []
+          "config": {
+            "position": "top"
+          },
+          "content": {
+            "brand": {
+              "label": "rumahku.com",
+              "href": "/"
+            },
+            "navigations": [
+              {
+                "label": "Beranda",
+                "href": "/"
+              },
+              {
+                "label": "Layanan",
+                "href": "/layanan"
+              },
+              {
+                "label": "Portofolio",
+                "href": "/portofolio"
+              },
+              {
+                "label": "Kontak",
+                "href": "/kontak"
+              }
+            ]
+          }
         },
         "div#intro": {
           "builder": "section",
           "isRoot": true,
-          "content": []
+          "content": [
+            {}
+          ]
         },
         "div#services": {
           "builder": "grid",
           "isRoot": true,
-          "content": []
+          "content": [
+            {},
+            {},
+            {}
+          ]
         }
       }
     },
@@ -214,17 +294,49 @@ const PRESET = {
         "div#menu": {
           "builder": "menu",
           "isRoot": true,
-          "content": []
+          "config": {
+            "position": "top"
+          },
+          "content": {
+            "brand": {
+              "label": "rumahku.com",
+              "href": "/"
+            },
+            "navigations": [
+              {
+                "label": "Beranda",
+                "href": "/"
+              },
+              {
+                "label": "Layanan",
+                "href": "/layanan"
+              },
+              {
+                "label": "Portofolio",
+                "href": "/portofolio"
+              },
+              {
+                "label": "Kontak",
+                "href": "/kontak"
+              }
+            ]
+          }
         },
         "div#intro": {
           "builder": "section",
           "isRoot": true,
-          "content": []
+          "content": [
+            {}
+          ]
         },
         "div#portfolio": {
           "builder": "grid",
           "isRoot": true,
-          "content": []
+          "content": [
+            {},
+            {},
+            {}
+          ]
         }
       },
       "modules": [
@@ -239,12 +351,40 @@ const PRESET = {
         "div#menu": {
           "builder": "menu",
           "isRoot": true,
-          "content": []
+          "config": {
+            "position": "top"
+          },
+          "content": {
+            "brand": {
+              "label": "rumahku.com",
+              "href": "/"
+            },
+            "navigations": [
+              {
+                "label": "Beranda",
+                "href": "/"
+              },
+              {
+                "label": "Layanan",
+                "href": "/layanan"
+              },
+              {
+                "label": "Portofolio",
+                "href": "/portofolio"
+              },
+              {
+                "label": "Kontak",
+                "href": "/kontak"
+              }
+            ]
+          }
         },
         "div#intro": {
           "builder": "section",
           "isRoot": true,
-          "content": []
+          "content": [
+            {}
+          ]
         },
         "div#contact": {
           "builder": "form",
@@ -263,131 +403,20 @@ const PRESET = {
     {
       "id": "content",
       "sheet": "content",
-      "endpoint": "https://script.google.com/macros/s/AKfycbzMZkEpta3y82XXsaTk43t9hkLePArrDHiGOipjFAsaVaIaLILq-hYp5xIOJ9wimfSo/exec",
+      "endpoint": "https://script.google.com/macros/s/AKfycbwRAZVeG_OC1GODnn5cJ0a-4AI2RN6LCLxX0B4wMflWJXg6lNxfvNtg-Pp_vlIfjn1yiw/exec",
       "params": {
-        "apiKey": "CMSPctNHDrmoWIgsdL41pN2ejh5VS5EGfu6x"
+        "apiKey": "CMS3_F87xmw2zA8TmtNjkV3OaaqPUj3pRCu2"
       }
     },
     {
       "id": "homepage",
       "sheet": "homepage",
-      "endpoint": "https://script.google.com/macros/s/AKfycbzMZkEpta3y82XXsaTk43t9hkLePArrDHiGOipjFAsaVaIaLILq-hYp5xIOJ9wimfSo/exec",
+      "endpoint": "https://script.google.com/macros/s/AKfycbwRAZVeG_OC1GODnn5cJ0a-4AI2RN6LCLxX0B4wMflWJXg6lNxfvNtg-Pp_vlIfjn1yiw/exec",
       "params": {
-        "apiKey": "CMSPctNHDrmoWIgsdL41pN2ejh5VS5EGfu6x"
+        "apiKey": "CMS3_F87xmw2zA8TmtNjkV3OaaqPUj3pRCu2"
       }
     }
   ],
-  "homepage": {
-    "blueprint": {
-      "id": "home",
-      "route": "/",
-      "sections": [
-        {
-          "id": "hero",
-          "selector": "hero.split",
-          "bindings": {
-            "eyebrow": "Eyebrow",
-            "title": "Title",
-            "description": "Description",
-            "media": "Image",
-            "actions": {
-              "label": "CTA Label",
-              "url": "CTA URL"
-            }
-          }
-        },
-        {
-          "id": "about",
-          "selector": "about.image-right",
-          "bindings": {
-            "title": "Title",
-            "description": "Description",
-            "media": "Image"
-          }
-        },
-        {
-          "id": "benefits",
-          "selector": "benefits.grid",
-          "bindings": {
-            "title": "Title",
-            "description": "Description",
-            "media": "Image"
-          }
-        },
-        {
-          "id": "faq",
-          "selector": "faq.accordion",
-          "config": {
-            "appearance": "compact",
-            "autoClose": true
-          },
-          "bindings": {
-            "title": "Title",
-            "description": "Description"
-          }
-        },
-        {
-          "id": "cta",
-          "selector": "cta.banner",
-          "bindings": {
-            "title": "Title",
-            "description": "Description",
-            "actions": {
-              "label": "CTA Label",
-              "url": "CTA URL"
-            }
-          }
-        }
-      ]
-    },
-    "content": {
-      "hero": {
-        "Eyebrow": "Arsitektur & Desain Interior",
-        "Title": "Merancang Ruang yang Bernyawa untuk Hunian Impian Anda",
-        "Description": "Saya Rini Amarti, arsitek dan desainer interior di Rumahku Studio. Saya membantu Anda menciptakan rumah yang indah, fungsional, dan mencerminkan cerita personal Anda sekeluarga.",
-        "CTA Label": "Konsultasi Desain",
-        "CTA URL": "mailto:saya@rumahku.com"
-      },
-      "about": {
-        "Title": "Tentang Rini Amarti & Rumahku Studio",
-        "Description": "Bagi saya, hunian lebih dari sekadar struktur bangunan—ia adalah tempat bertumbuh, beristirahat, dan merajut memori. Melalui Rumahku Studio, saya menggabungkan keahlian tata ruang, pencahayaan alami, serta material berkualitas untuk menghasilkan karya arsitektur dan interior yang selaras dengan gaya hidup Anda."
-      },
-      "benefits": [
-        {
-          "Title": "Pendekatan Personal & Berkarakter",
-          "Description": "Setiap rancangan dikembangkan berdasar kebiasaan, preferensi gaya, dan kebutuhan spesifik setiap anggota keluarga Anda."
-        },
-        {
-          "Title": "Keseimbangan Estetika & Fungsionalitas",
-          "Description": "Desain tidak hanya elok dipandang, tetapi juga memaksimalkan sirkulasi udara, pencahayaan alami, dan efisiensi ruang."
-        },
-        {
-          "Title": "Panduan dari Konsep hingga Realisasi",
-          "Description": "Mendampingi proses perencanaan tata ruang, pemilihan material interior, hingga pengawasan estetika akhir hunian."
-        }
-      ],
-      "faq": [
-        {
-          "Title": "Layanan apa saja yang disediakan Rumahku Studio?",
-          "Description": "Kami melayani perencanaan desain arsitektur rumah tinggal baru, renovasi hunian, perancangan desain interior, hingga konsultasi pemilihan material dan tata letak perabot."
-        },
-        {
-          "Title": "Bagaimana alur konsultasi awal?",
-          "Description": "Anda dapat menghubungi kami melalui formulir kontak atau email. Kami akan menjadwalkan sesi diskusi awal untuk mendengarkan kebutuhan, estimasi anggaran, serta visi hunian Anda."
-        },
-        {
-          "Title": "Apakah bisa melayani proyek di luar kota?",
-          "Description": "Ya, kami dapat melayani konsultasi desain secara daring untuk proyek di berbagai wilayah di Indonesia, dengan opsi peninjauan lokasi sesuai kesepakatan."
-        }
-      ],
-      "cta": {
-        "Title": "Siap Mewujudkan Hunian Idaman Anda?",
-        "Description": "Mari diskusikan konsep rumah impian Anda bersama Rini Amarti di Rumahku Studio.",
-        "CTA Label": "Hubungi Saya Sekarang",
-        "CTA URL": "mailto:saya@rumahku.com"
-      }
-    }
-  },
   "wizard": {
     "answers": {
       "web-type": "profile",
@@ -407,21 +436,13 @@ const PRESET = {
         {}
       ]
     },
-    "generatedAt": "2026-12-16T20:58:26.433Z"
+    "generatedAt": "2026-12-17T22:49:17.215Z"
   }
 };
 
-function homepageKey(column) {
-  const parts = String(column).trim().split(/[^A-Za-z0-9]+/).filter(Boolean);
-  return (parts[0] || "").toLowerCase() + parts.slice(1)
-    .map((part) => part.charAt(0).toUpperCase() + part.slice(1).toLowerCase())
-    .join("");
-}
-
 function homepageRow(record, column) {
   if (!record || column === undefined || column === null) return "";
-  const key = homepageKey(column);
-  const value = record[key] !== undefined ? record[key] : record[column];
+  const value = record[column];
   return value === undefined || value === null ? "" : value;
 }
 
@@ -459,93 +480,48 @@ function homepageSeed(seed) {
   }
 }
 
-function homepagePublished(row) {
-  const value = homepageRow(row, "Published");
-  return value === true || value === 1 || /^(true|1)$/i.test(String(value));
+/** The CMS sometimes echoes the header labels as data[0]; never treat that as a node. */
+function homepageHeaderRow(row) {
+  return String(homepageRow(row, "uid")) === "uid" || String(homepageRow(row, "component")) === "component";
 }
 
-/** Rows of the one sheet grouped by their Selector value (hero.split, faq.accordion). */
-function homepageGroup(rows) {
-  const groups = {};
-  rows.forEach((row) => {
-    const selector = String(homepageRow(row, "Selector") || "").trim();
-    if (!selector) return;
-    (groups[selector] || (groups[selector] = [])).push(row);
-  });
-  return groups;
-}
-
-function homepageSelect(entry, rows) {
-  const filter = entry.filter || null;
-  const selected = rows.filter((row) => !filter || Object.keys(filter).every((column) => {
-    if (column === "Published" && filter[column] === true) return homepagePublished(row);
-    return String(homepageRow(row, column)) === String(filter[column]);
-  }));
-  // Item order comes from the Item column, never from the sheet's row order.
-  return selected.slice().sort((left, right) =>
-    Number(homepageRow(left, "Item") || 0) - Number(homepageRow(right, "Item") || 0));
-}
-
-/**
- * True when every cell the record carries repeats its own column title — the CMS
- * answered the header row as data. Measured on the 2026-12-09 live run: the singleton
- * `homepage_hero` table came back as [labels, row] while the collection
- * `homepage_faq` came back clean, and a label row bound as content renders the word
- * "Title" where a hero title belongs.
- *
- * The walk runs over the record's own keys, not the field list: the CMS omits empty
- * cells, so a label row can arrive as a subset of the columns. One unknown or
- * mismatched key means this is content, not a header.
- */
-function homepageHeaderRow(record, fields) {
-  if (!record || !Array.isArray(fields) || !fields.length) return false;
-  const titles = {};
-  fields.forEach((field) => {
-    const title = field && field.title !== undefined ? field.title : undefined;
-    if (title === undefined || title === null || title === "") return;
-    titles[homepageKey(title)] = title;
-  });
-  const keys = Object.keys(record);
-  if (!keys.length) return false;
-  let matched = 0;
-  for (const key of keys) {
-    const title = titles[key];
-    if (title === undefined) return false;
-    if (String(record[key]) !== String(title)) return false;
-    matched++;
+function homepageAt(root, path) {
+  let current = root;
+  for (const segment of path || []) {
+    if (current === null || current === undefined) return null;
+    current = current[segment];
   }
-  return matched > 0;
+  return current;
 }
 
-function homepageBind(node, row) {
-  if (Array.isArray(node)) { node.forEach((child) => homepageBind(child, row)); return; }
-  if (!node || typeof node !== "object") return;
-  const attrs = node.attrs;
-  if (attrs && typeof attrs === "object") {
-    if (typeof attrs["data-bind"] === "string") node.content = homepageRow(row, attrs["data-bind"]);
-    Object.keys(attrs).forEach((key) => {
-      if (key.indexOf("data-bind-") === 0) attrs[key.slice(10)] = homepageRow(row, attrs[key]);
-    });
-  }
-  Object.values(node).forEach((value) => homepageBind(value, row));
-}
-
-function homepagePayload(row, fields) {
-  const out = {};
-  Object.keys(fields || {}).forEach((field) => { out[field] = homepageRow(row, fields[field]); });
-  return out;
-}
-
-function homepageUpdate(entry, node, rows) {
-  if (!node) return;
-  if (entry.type === "record") { homepageBind(node, rows[0] || {}); return; }
-  if (entry.type === "builder") { node.content = rows.map((row) => homepagePayload(row, entry.fields)); return; }
-  const template = entry.item || (Array.isArray(node.content) ? node.content[0] : null);
-  if (!template) return;
-  node.content = rows.map((row) => {
-    const item = JSON.parse(JSON.stringify(template));
-    homepageBind(item, row);
-    return item;
+/** Patches the AST by uid: text → node.content, imageUrl → attrs.src, item → payload fields. */
+function homepageApply(page, plan, rows) {
+  const byUid = {};
+  (rows || []).forEach((row) => {
+    if (homepageHeaderRow(row)) return;
+    const uid = String(homepageRow(row, "uid") || "").trim();
+    if (uid) byUid[uid] = row;
+  });
+  (plan || []).forEach((entry) => {
+    const row = byUid[entry.uid];
+    if (!row) return;
+    const target = homepageAt(page, entry.path);
+    if (!target || typeof target !== "object") return;
+    const text = String(homepageRow(row, "text"));
+    const image = String(homepageRow(row, "imageUrl"));
+    if (entry.kind === "item") {
+      const fields = entry.fields || { name: "title", text: "description", image: "image" };
+      const name = String(homepageRow(row, "name"));
+      if (name !== "" && fields.name) target[fields.name] = name;
+      if (text !== "" && fields.text) target[fields.text] = text;
+      if (image !== "" && fields.image) target[fields.image] = image;
+      return;
+    }
+    if (text !== "") target.content = text;
+    if (image !== "") {
+      target.attrs = target.attrs || {};
+      target.attrs.src = image;
+    }
   });
 }
 
@@ -559,14 +535,9 @@ async function homepageHydrate(page, plan, http, query) {
     return;
   }
   if (!payload || payload.success === false || !Array.isArray(payload.data)) return;
-  const live = payload.data.filter((record) => !homepageHeaderRow(record, payload.fields));
-  const groups = homepageGroup(live);
-  plan.forEach((entry) => {
-    const rows = homepageSelect(entry, groups[entry.selector] || []);
-    // An empty section keeps the seed copy: an owner who cleared a section has
-    // edited the site, it has not broken it.
-    if (rows.length) homepageUpdate(entry, page[entry.root], rows);
-  });
+  // An empty sheet keeps the seed copy: an owner who cleared the sheet has
+  // edited the site, it has not broken it.
+  homepageApply(page, plan, payload.data);
 }
 
 
@@ -600,305 +571,432 @@ registry.register("grid", () => ({ path: "@aio-ui/grid" }));
 registry.register("menu", () => ({ path: "@aio-ui/menu" }));
 registry.register("message", () => ({ path: "@aio-ui/message" }));
 registry.register("section", () => ({ path: "@aio-ui/section" }));
-const HOMEPAGE_QUERY = {"sheetName":"homepage","limit":100,"apiKey":"CMSPctNHDrmoWIgsdL41pN2ejh5VS5EGfu6x"};
-const HOMEPAGE_SEED = {"prefix":"aio:rumahku-com:0.3.4:2026-12-16T20:58:26.433Z","ttlDays":1,"queries":[{"query":{"sheetName":"homepage","limit":100,"apiKey":"CMSPctNHDrmoWIgsdL41pN2ejh5VS5EGfu6x"},"envelope":{"success":true,"message":"Data retrieved successfully.","data":[{"uuid":"rumahku-com-hero-001","key":"rumahku-com:hero:1","selector":"hero.split","order":1,"item":1,"eyebrow":"Arsitektur & Desain Interior","title":"Merancang Ruang yang Bernyawa untuk Hunian Impian Anda","description":"Saya Rini Amarti, arsitek dan desainer interior di Rumahku Studio. Saya membantu Anda menciptakan rumah yang indah, fungsional, dan mencerminkan cerita personal Anda sekeluarga.","ctaLabel":"Konsultasi Desain","ctaUrl":"mailto:saya@rumahku.com"},{"uuid":"rumahku-com-about-001","key":"rumahku-com:about:1","selector":"about.image-right","order":2,"item":1,"title":"Tentang Rini Amarti & Rumahku Studio","description":"Bagi saya, hunian lebih dari sekadar struktur bangunan—ia adalah tempat bertumbuh, beristirahat, dan merajut memori. Melalui Rumahku Studio, saya menggabungkan keahlian tata ruang, pencahayaan alami, serta material berkualitas untuk menghasilkan karya arsitektur dan interior yang selaras dengan gaya hidup Anda."},{"uuid":"rumahku-com-benefits-001","key":"rumahku-com:benefits:1","selector":"benefits.grid","order":3,"item":1,"published":true,"title":"Pendekatan Personal & Berkarakter","description":"Setiap rancangan dikembangkan berdasar kebiasaan, preferensi gaya, dan kebutuhan spesifik setiap anggota keluarga Anda."},{"uuid":"rumahku-com-benefits-002","key":"rumahku-com:benefits:2","selector":"benefits.grid","order":3,"item":2,"published":true,"title":"Keseimbangan Estetika & Fungsionalitas","description":"Desain tidak hanya elok dipandang, tetapi juga memaksimalkan sirkulasi udara, pencahayaan alami, dan efisiensi ruang."},{"uuid":"rumahku-com-benefits-003","key":"rumahku-com:benefits:3","selector":"benefits.grid","order":3,"item":3,"published":true,"title":"Panduan dari Konsep hingga Realisasi","description":"Mendampingi proses perencanaan tata ruang, pemilihan material interior, hingga pengawasan estetika akhir hunian."},{"uuid":"rumahku-com-faq-001","key":"rumahku-com:faq:1","selector":"faq.accordion","order":4,"item":1,"published":true,"title":"Layanan apa saja yang disediakan Rumahku Studio?","description":"Kami melayani perencanaan desain arsitektur rumah tinggal baru, renovasi hunian, perancangan desain interior, hingga konsultasi pemilihan material dan tata letak perabot."},{"uuid":"rumahku-com-faq-002","key":"rumahku-com:faq:2","selector":"faq.accordion","order":4,"item":2,"published":true,"title":"Bagaimana alur konsultasi awal?","description":"Anda dapat menghubungi kami melalui formulir kontak atau email. Kami akan menjadwalkan sesi diskusi awal untuk mendengarkan kebutuhan, estimasi anggaran, serta visi hunian Anda."},{"uuid":"rumahku-com-faq-003","key":"rumahku-com:faq:3","selector":"faq.accordion","order":4,"item":3,"published":true,"title":"Apakah bisa melayani proyek di luar kota?","description":"Ya, kami dapat melayani konsultasi desain secara daring untuk proyek di berbagai wilayah di Indonesia, dengan opsi peninjauan lokasi sesuai kesepakatan."},{"uuid":"rumahku-com-cta-001","key":"rumahku-com:cta:1","selector":"cta.banner","order":5,"item":1,"title":"Siap Mewujudkan Hunian Idaman Anda?","description":"Mari diskusikan konsep rumah impian Anda bersama Rini Amarti di Rumahku Studio.","ctaLabel":"Hubungi Saya Sekarang","ctaUrl":"mailto:saya@rumahku.com"}],"fields":[{"title":"UUID","type":"text"},{"title":"Key","type":"text"},{"title":"Selector","type":"text"},{"title":"Order","type":"number"},{"title":"Item","type":"number"},{"title":"Published","type":"checkbox"},{"title":"Target","type":"text"},{"title":"Eyebrow","type":"text"},{"title":"Title","type":"text"},{"title":"Description","type":"textarea"},{"title":"Image","type":"url"},{"title":"Value","type":"text"},{"title":"CTA Label","type":"text"},{"title":"CTA URL","type":"url"}],"meta":{"totalItems":9,"itemsPerPage":100,"currentPage":1,"totalPages":1,"links":{}}}}]};
+const HOMEPAGE_QUERY = {"sheetName":"homepage","limit":100,"apiKey":"CMS3_F87xmw2zA8TmtNjkV3OaaqPUj3pRCu2"};
+const HOMEPAGE_SEED = {"prefix":"aio:rumahku-com:0.3.4:2026-12-17T22:49:17.215Z","ttlDays":1,"queries":[{"query":{"sheetName":"homepage","limit":100,"apiKey":"CMS3_F87xmw2zA8TmtNjkV3OaaqPUj3pRCu2"},"envelope":{"success":true,"message":"Data retrieved successfully.","data":[{"uid":"h-001","component":"menu","name":"menu"},{"uid":"h-002","name":"hero","content":"h-002-c001, h-002-c002, h-002-c003, h-002-c004, h-002-c005"},{"uid":"h-002-c001","name":"eyebrow","text":"Arsitektur & Desain Interior"},{"uid":"h-002-c002","name":"title","text":"Mewujudkan Ruang Tinggal yang Hangat dan Bermakna"},{"uid":"h-002-c003","name":"description","text":"Selamat datang di Rumahku Studio. Bersama Rini Amarti, setiap sudut hunian dirancang dengan memadukan keindahan visual dan kenyamanan fungsional untuk keluarga Anda."},{"uid":"h-002-c004","name":"media"},{"uid":"h-002-c005","name":"actions","content":"h-002-c005-c001"},{"uid":"h-002-c005-c001","name":"action","text":"Lihat Portofolio"},{"uid":"h-003","name":"about","content":"h-003-c001, h-003-c002, h-003-c003"},{"uid":"h-003-c001","name":"title","text":"Tentang Rumahku Studio"},{"uid":"h-003-c002","name":"description","text":"Didirikan oleh Rini Amarti, Rumahku Studio hadir untuk mewujudkan hunian yang merefleksikan karakter dan kebutuhan setiap pemiliknya melalui sentuhan arsitektur kontemporer dan interior yang bersahaja."},{"uid":"h-003-c003","name":"media"},{"uid":"h-004","name":"benefits","content":"h-004-c001, h-004-c002"},{"uid":"h-004-c001","name":"eyebrow","text":"Keunggulan Desain Kami"},{"uid":"h-004-c002","name":"benefits","content":"h-004-c002-c001, h-004-c002-c002, h-004-c002-c003"},{"uid":"h-004-c002-c001","name":"item","content":"h-004-c002-c001-c001, h-004-c002-c001-c002, h-004-c002-c001-c003"},{"uid":"h-004-c002-c001-c001","name":"title","text":"Desain Personalisasi"},{"uid":"h-004-c002-c001-c002","name":"description","text":"Setiap rancangan disesuaikan sepenuhnya dengan gaya hidup, kebiasaan, serta preferensi estetika penghuni rumah."},{"uid":"h-004-c002-c001-c003","name":"media"},{"uid":"h-004-c002-c002","name":"item","content":"h-004-c002-c002-c001, h-004-c002-c002-c002, h-004-c002-c002-c003"},{"uid":"h-004-c002-c002-c001","name":"title","text":"Efisiensi Ruang & Pencahayaan"},{"uid":"h-004-c002-c002-c002","name":"description","text":"Optimalisasi sirkulasi udara dan cahaya alami demi hunian yang sehat, hemat energi, dan nyaman ditinggali."},{"uid":"h-004-c002-c002-c003","name":"media"},{"uid":"h-004-c002-c003","name":"item","content":"h-004-c002-c003-c001, h-004-c002-c003-c002, h-004-c002-c003-c003"},{"uid":"h-004-c002-c003-c001","name":"title","text":"Eksplorasi Material Berkualitas"},{"uid":"h-004-c002-c003-c002","name":"description","text":"Pemilihan material yang harmonis, tahan lama, dan berkarakter untuk menciptakan atmosfer ruang yang hangat."},{"uid":"h-004-c002-c003-c003","name":"media"},{"uid":"h-005","name":"faq","content":"h-005-c001, h-005-c002"},{"uid":"h-005-c001","name":"title","text":"Pertanyaan yang Sering Diajukan"},{"uid":"h-005-c002","component":"accordion","name":"faq","content":"h-005-c002-gc001, h-005-c002-gc002, h-005-c002-gc003"},{"uid":"h-005-c002-gc001","component":"accordion","name":"Apa saja lingkup layanan yang disediakan?","text":"Kami melayani perencanaan arsitektur bangunan baru, renovasi rumah tinggal, hingga perancangan interior ruangan secara lengkap."},{"uid":"h-005-c002-gc002","component":"accordion","name":"Bagaimana alur kerja sama proyek?","text":"Proses dimulai dari sesi konsultasi awal, pengembangan konsep dan denah ruang, pembuatan visualisasi 3D, hingga penyusunan gambar kerja detail."},{"uid":"h-005-c002-gc003","component":"accordion","name":"Apakah melayani konsultasi di luar kota?","text":"Ya, kami melayani proyek di berbagai wilayah melalui koordinasi desain secara daring dan jadwal survei berkala."},{"uid":"h-006","name":"cta","content":"h-006-c001, h-006-c002, h-006-c003"},{"uid":"h-006-c001","name":"title","text":"Siap Merancang Hunian Idaman Anda?"},{"uid":"h-006-c002","name":"description","text":"Mari diskusikan kebutuhan dan visi rumah impian Anda bersama arsitek kami."},{"uid":"h-006-c003","name":"actions","content":"h-006-c003-c001"},{"uid":"h-006-c003-c001","name":"action","text":"Hubungi Rini Amarti"}],"fields":[{"title":"uid","type":"text"},{"title":"component","type":"text"},{"title":"name","type":"text"},{"title":"text","type":"textarea"},{"title":"imageUrl","type":"url"},{"title":"content","type":"textarea"},{"title":"timestamp","type":"text"}],"meta":{"totalItems":38,"itemsPerPage":100,"currentPage":1,"totalPages":1,"links":{}}}}]};
 homepageSeed(HOMEPAGE_SEED);
-const CACHE_PREFIX = "aio:rumahku-com:0.3.4:2026-12-16T20:58:26.433Z";
+const CACHE_PREFIX = "aio:rumahku-com:0.3.4:2026-12-17T22:49:17.215Z";
 const httpService = new HttpService({ url: PRESET.data[0].endpoint, cacheEnabled: true, cachePrefix: CACHE_PREFIX, cacheTtlDays: 1, delay: 0 });
 
 const pages = Object.fromEntries(PRESET.pages.map((page) => [page.id, page.content]));
 
 /**
- * The homepage page is the blueprint's page, compiled by the engine: the AST
- * replaces the hand written one at the same route, so a CMS title edit reaches a
- * node that exists. The cache is seeded first, so the read is a hit until TTL;
- * a slow or failed source keeps the seed copy embedded in the AST.
+ * The home page AST is already straight data in PRESET. The cache is seeded
+ * first, so the read is a hit until TTL; a slow or failed source keeps the seed
+ * copy embedded in the AST. Rows patch nodes by uid (no marker attributes).
  */
-const homepagePage = {
-  "div#menu": {
-    "builder": "menu",
-    "isRoot": true,
-    "content": []
-  },
-  "section#hero": {
-    "content": {
-      "p.eyebrow": {
-        "attrs": {
-          "data-bind": "Eyebrow"
-        },
-        "content": "Arsitektur & Desain Interior"
-      },
-      "h1.title": {
-        "attrs": {
-          "data-bind": "Title"
-        },
-        "content": "Merancang Ruang yang Bernyawa untuk Hunian Impian Anda"
-      },
-      "p.description": {
-        "attrs": {
-          "data-bind": "Description"
-        },
-        "content": "Saya Rini Amarti, arsitek dan desainer interior di Rumahku Studio. Saya membantu Anda menciptakan rumah yang indah, fungsional, dan mencerminkan cerita personal Anda sekeluarga."
-      },
-      "img.media": {
-        "attrs": {
-          "src": "",
-          "alt": "",
-          "loading": "lazy",
-          "data-bind-src": "Image"
-        }
-      },
-      "div.actions": {
-        "content": {
-          "a.action": {
-            "attrs": {
-              "href": "mailto:saya@rumahku.com",
-              "data-bind-href": "CTA URL",
-              "data-bind": "CTA Label"
-            },
-            "content": "Konsultasi Desain"
-          }
-        }
-      }
-    }
-  },
-  "section#about": {
-    "content": {
-      "h2.title": {
-        "attrs": {
-          "data-bind": "Title"
-        },
-        "content": "Tentang Rini Amarti & Rumahku Studio"
-      },
-      "p.description": {
-        "attrs": {
-          "data-bind": "Description"
-        },
-        "content": "Bagi saya, hunian lebih dari sekadar struktur bangunan—ia adalah tempat bertumbuh, beristirahat, dan merajut memori. Melalui Rumahku Studio, saya menggabungkan keahlian tata ruang, pencahayaan alami, serta material berkualitas untuk menghasilkan karya arsitektur dan interior yang selaras dengan gaya hidup Anda."
-      },
-      "img.media": {
-        "attrs": {
-          "src": "",
-          "alt": "",
-          "loading": "lazy",
-          "data-bind-src": "Image"
-        }
-      }
-    }
-  },
-  "div#benefits": {
-    "content": [
-      {
-        "article.item": {
-          "content": {
-            "h3.title": {
-              "attrs": {
-                "data-bind": "Title"
-              },
-              "content": "Pendekatan Personal & Berkarakter"
-            },
-            "p.description": {
-              "attrs": {
-                "data-bind": "Description"
-              },
-              "content": "Setiap rancangan dikembangkan berdasar kebiasaan, preferensi gaya, dan kebutuhan spesifik setiap anggota keluarga Anda."
-            },
-            "img.media": {
-              "attrs": {
-                "src": "",
-                "alt": "",
-                "loading": "lazy",
-                "data-bind-src": "Image"
-              }
-            }
-          }
-        }
-      },
-      {
-        "article.item": {
-          "content": {
-            "h3.title": {
-              "attrs": {
-                "data-bind": "Title"
-              },
-              "content": "Keseimbangan Estetika & Fungsionalitas"
-            },
-            "p.description": {
-              "attrs": {
-                "data-bind": "Description"
-              },
-              "content": "Desain tidak hanya elok dipandang, tetapi juga memaksimalkan sirkulasi udara, pencahayaan alami, dan efisiensi ruang."
-            },
-            "img.media": {
-              "attrs": {
-                "src": "",
-                "alt": "",
-                "loading": "lazy",
-                "data-bind-src": "Image"
-              }
-            }
-          }
-        }
-      },
-      {
-        "article.item": {
-          "content": {
-            "h3.title": {
-              "attrs": {
-                "data-bind": "Title"
-              },
-              "content": "Panduan dari Konsep hingga Realisasi"
-            },
-            "p.description": {
-              "attrs": {
-                "data-bind": "Description"
-              },
-              "content": "Mendampingi proses perencanaan tata ruang, pemilihan material interior, hingga pengawasan estetika akhir hunian."
-            },
-            "img.media": {
-              "attrs": {
-                "src": "",
-                "alt": "",
-                "loading": "lazy",
-                "data-bind-src": "Image"
-              }
-            }
-          }
-        }
-      }
-    ]
-  },
-  "div#faq": {
-    "builder": "accordion",
-    "isRoot": true,
-    "config": {
-      "appearance": "compact",
-      "autoClose": true
-    },
-    "content": [
-      {
-        "title": "Layanan apa saja yang disediakan Rumahku Studio?",
-        "description": "Kami melayani perencanaan desain arsitektur rumah tinggal baru, renovasi hunian, perancangan desain interior, hingga konsultasi pemilihan material dan tata letak perabot."
-      },
-      {
-        "title": "Bagaimana alur konsultasi awal?",
-        "description": "Anda dapat menghubungi kami melalui formulir kontak atau email. Kami akan menjadwalkan sesi diskusi awal untuk mendengarkan kebutuhan, estimasi anggaran, serta visi hunian Anda."
-      },
-      {
-        "title": "Apakah bisa melayani proyek di luar kota?",
-        "description": "Ya, kami dapat melayani konsultasi desain secara daring untuk proyek di berbagai wilayah di Indonesia, dengan opsi peninjauan lokasi sesuai kesepakatan."
-      }
-    ]
-  },
-  "section#cta": {
-    "content": {
-      "h2.title": {
-        "attrs": {
-          "data-bind": "Title"
-        },
-        "content": "Siap Mewujudkan Hunian Idaman Anda?"
-      },
-      "p.description": {
-        "attrs": {
-          "data-bind": "Description"
-        },
-        "content": "Mari diskusikan konsep rumah impian Anda bersama Rini Amarti di Rumahku Studio."
-      },
-      "div.actions": {
-        "content": {
-          "a.action": {
-            "attrs": {
-              "href": "mailto:saya@rumahku.com",
-              "data-bind-href": "CTA URL",
-              "data-bind": "CTA Label"
-            },
-            "content": "Hubungi Saya Sekarang"
-          }
-        }
-      }
-    }
-  }
-};
+const HOMEPAGE_PAGE_ID = "home";
 const homepagePlan = [
   {
-    "root": "section#hero",
-    "selector": "hero.split",
-    "sheet": "homepage",
-    "order": 1,
-    "filter": null,
-    "type": "record"
+    "uid": "h-001",
+    "path": [
+      "div#menu"
+    ],
+    "kind": "node"
   },
   {
-    "root": "section#about",
-    "selector": "about.image-right",
-    "sheet": "homepage",
-    "order": 2,
-    "filter": null,
-    "type": "record"
+    "uid": "h-002",
+    "path": [
+      "section#hero"
+    ],
+    "kind": "node"
   },
   {
-    "root": "div#benefits",
-    "selector": "benefits.grid",
-    "sheet": "homepage",
-    "order": 3,
-    "filter": {
-      "Published": true
-    },
-    "type": "list",
-    "item": {
-      "article.item": {
-        "content": {
-          "h3.title": {
-            "attrs": {
-              "data-bind": "Title"
-            },
-            "content": ""
-          },
-          "p.description": {
-            "attrs": {
-              "data-bind": "Description"
-            },
-            "content": ""
-          },
-          "img.media": {
-            "attrs": {
-              "src": "",
-              "alt": "",
-              "loading": "lazy",
-              "data-bind-src": "Image"
-            }
-          }
-        }
-      }
-    }
+    "uid": "h-002-c001",
+    "path": [
+      "section#hero",
+      "content",
+      "p.eyebrow"
+    ],
+    "kind": "node"
   },
   {
-    "root": "div#faq",
-    "selector": "faq.accordion",
-    "sheet": "homepage",
-    "order": 4,
-    "filter": {
-      "Published": true
-    },
-    "type": "builder",
+    "uid": "h-002-c002",
+    "path": [
+      "section#hero",
+      "content",
+      "h1.title"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-002-c003",
+    "path": [
+      "section#hero",
+      "content",
+      "p.description"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-002-c004",
+    "path": [
+      "section#hero",
+      "content",
+      "img.media"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-002-c005",
+    "path": [
+      "section#hero",
+      "content",
+      "div.actions"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-002-c005-c001",
+    "path": [
+      "section#hero",
+      "content",
+      "div.actions",
+      "content",
+      "a.action"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-003",
+    "path": [
+      "section#about"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-003-c001",
+    "path": [
+      "section#about",
+      "content",
+      "h2.title"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-003-c002",
+    "path": [
+      "section#about",
+      "content",
+      "p.description"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-003-c003",
+    "path": [
+      "section#about",
+      "content",
+      "img.media"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-004",
+    "path": [
+      "section#benefits"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-004-c001",
+    "path": [
+      "section#benefits",
+      "content",
+      "p.eyebrow"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-004-c002",
+    "path": [
+      "section#benefits",
+      "content",
+      "div#benefits"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-004-c002-c001",
+    "path": [
+      "section#benefits",
+      "content",
+      "div#benefits",
+      "content",
+      0,
+      "article.item"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-004-c002-c001-c001",
+    "path": [
+      "section#benefits",
+      "content",
+      "div#benefits",
+      "content",
+      0,
+      "article.item",
+      "content",
+      "h3.title"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-004-c002-c001-c002",
+    "path": [
+      "section#benefits",
+      "content",
+      "div#benefits",
+      "content",
+      0,
+      "article.item",
+      "content",
+      "p.description"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-004-c002-c001-c003",
+    "path": [
+      "section#benefits",
+      "content",
+      "div#benefits",
+      "content",
+      0,
+      "article.item",
+      "content",
+      "img.media"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-004-c002-c002",
+    "path": [
+      "section#benefits",
+      "content",
+      "div#benefits",
+      "content",
+      1,
+      "article.item"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-004-c002-c002-c001",
+    "path": [
+      "section#benefits",
+      "content",
+      "div#benefits",
+      "content",
+      1,
+      "article.item",
+      "content",
+      "h3.title"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-004-c002-c002-c002",
+    "path": [
+      "section#benefits",
+      "content",
+      "div#benefits",
+      "content",
+      1,
+      "article.item",
+      "content",
+      "p.description"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-004-c002-c002-c003",
+    "path": [
+      "section#benefits",
+      "content",
+      "div#benefits",
+      "content",
+      1,
+      "article.item",
+      "content",
+      "img.media"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-004-c002-c003",
+    "path": [
+      "section#benefits",
+      "content",
+      "div#benefits",
+      "content",
+      2,
+      "article.item"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-004-c002-c003-c001",
+    "path": [
+      "section#benefits",
+      "content",
+      "div#benefits",
+      "content",
+      2,
+      "article.item",
+      "content",
+      "h3.title"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-004-c002-c003-c002",
+    "path": [
+      "section#benefits",
+      "content",
+      "div#benefits",
+      "content",
+      2,
+      "article.item",
+      "content",
+      "p.description"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-004-c002-c003-c003",
+    "path": [
+      "section#benefits",
+      "content",
+      "div#benefits",
+      "content",
+      2,
+      "article.item",
+      "content",
+      "img.media"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-005",
+    "path": [
+      "section#faq"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-005-c001",
+    "path": [
+      "section#faq",
+      "content",
+      "h2.title"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-005-c002",
+    "path": [
+      "section#faq",
+      "content",
+      "div#faq"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-005-c002-gc001",
+    "path": [
+      "section#faq",
+      "content",
+      "div#faq",
+      "content",
+      0
+    ],
+    "kind": "item",
     "fields": {
-      "title": "Title",
-      "description": "Description"
+      "name": "title",
+      "text": "description",
+      "image": "image"
     }
   },
   {
-    "root": "section#cta",
-    "selector": "cta.banner",
-    "sheet": "homepage",
-    "order": 5,
-    "filter": null,
-    "type": "record"
+    "uid": "h-005-c002-gc002",
+    "path": [
+      "section#faq",
+      "content",
+      "div#faq",
+      "content",
+      1
+    ],
+    "kind": "item",
+    "fields": {
+      "name": "title",
+      "text": "description",
+      "image": "image"
+    }
+  },
+  {
+    "uid": "h-005-c002-gc003",
+    "path": [
+      "section#faq",
+      "content",
+      "div#faq",
+      "content",
+      2
+    ],
+    "kind": "item",
+    "fields": {
+      "name": "title",
+      "text": "description",
+      "image": "image"
+    }
+  },
+  {
+    "uid": "h-006",
+    "path": [
+      "section#cta"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-006-c001",
+    "path": [
+      "section#cta",
+      "content",
+      "h2.title"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-006-c002",
+    "path": [
+      "section#cta",
+      "content",
+      "p.description"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-006-c003",
+    "path": [
+      "section#cta",
+      "content",
+      "div.actions"
+    ],
+    "kind": "node"
+  },
+  {
+    "uid": "h-006-c003-c001",
+    "path": [
+      "section#cta",
+      "content",
+      "div.actions",
+      "content",
+      "a.action"
+    ],
+    "kind": "node"
   }
 ];
-PRESET.pages.forEach((page) => {
-  if (page.route === PRESET.homepage.blueprint.route) pages[page.id] = homepagePage;
-});
-const homepageReady = homepageHydrate(homepagePage, homepagePlan, httpService, HOMEPAGE_QUERY);
+const homepageReady = homepageHydrate(pages[HOMEPAGE_PAGE_ID], homepagePlan, httpService, HOMEPAGE_QUERY);
 
 
 /**
