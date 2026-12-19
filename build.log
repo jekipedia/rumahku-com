@@ -1,0 +1,195 @@
+2026-12-19T05:24:09.385Z LOG [testBuild] start type=profile web-name=rumahku.com web-type=profile
+2026-12-19T05:24:09.389Z LOG [build] start id=rumahku-com model=profile provider=random
+2026-12-19T05:24:42.535Z LOGGER [AI] raw {"provider":"random","model":"deepseek-v4.1-flash-free","ms":33078,"promptChars":6246,"chars":9764}
+{
+  "contentSchema": 3,
+  "site": {
+    "tagline": "Merancang hunian yang tumbuh dari cara Anda hidup.",
+    "seo": {
+      "title": "Rumahku Studio — Arsitektur & Desain Interior",
+      "description": "Rumahku Studio merancang rumah tinggal dan interior yang personal, fungsional, dan nyaman. Konsultasi arsitektur & desain interior bersama Rini Amarti.",
+      "keywords": ["arsitektur", "desain interior", "rumah tinggal", "renovasi", "Rumahku Studio", "Rini Amarti"]
+    }
+  },
+  "pages": {
+    "home": {
+      "div#hero": [
+        {
+          "title": "Hunian yang dirancang untuk hidup Anda",
+          "description": "Rumahku Studio membantu Anda mewujudkan rumah yang nyaman, fungsional, dan personal melalui pendekatan arsitektur serta desain interior yang menyeluruh.",
+          "imageUrl": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80"
+        }
+      ],
+      "div#about": [
+        {
+          "title": "Ruang yang bercerita tentang penghuninya",
+          "description": "Saya Rini Amarti, arsitek dan desainer interior di balik Rumahku Studio. Saya percaya bahwa rumah yang baik bukan hanya indah dipandang, tetapi juga mendukung kebiasaan, kebutuhan, dan cerita setiap penghuninya. Melalui rumahku.com, saya ingin berbagi karya dan proses di balik setiap hunian yang kami rancang.",
+          "imageUrl": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=80"
+        }
+      ],
+      "section#benefits": {
+        "p.eyebrow": "Mengapa Rumahku Studio",
+        "div#benefits": {
+          "article.item": [
+            {
+              "h3.title": "Pendekatan personal",
+              "p.description": "Setiap rancangan dimulai dari mendengarkan: bagaimana Anda tinggal, bekerja, dan berkumpul bersama keluarga.",
+              "img.media": {
+                "imageUrl": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80"
+              }
+            },
+            {
+              "h3.title": "Solusi menyeluruh",
+              "p.description": "Dari tata ruang, material, hingga detail interior, semuanya dirancang agar saling mendukung.",
+              "img.media": {
+                "imageUrl": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=800&q=80"
+              }
+            },
+            {
+              "h3.title": "Fungsional dan tahan lama",
+              "p.description": "Kami memilih solusi yang tidak hanya cantik, tetapi juga mudah dirawat dan sesuai anggaran.",
+              "img.media": {
+                "imageUrl": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80"
+              }
+            },
+            {
+              "h3.title": "Proses yang transparan",
+              "p.description": "Anda tahu tahapan, estimasi, dan keputusan penting di setiap langkah, tanpa kejutan di tengah jalan.",
+              "img.media": {
+                "imageUrl": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80"
+              }
+            }
+          ]
+        }
+      },
+      "section#faq": {
+        "h2.title": "Pertanyaan yang sering diajukan",
+        "div#faq": [
+          {
+            "title": "Apakah bisa konsultasi sebelum punya lahan?",
+            "description": "Bisa. Kami membantu menilai kebutuhan ruang dan potensi lahan, termasuk memberi masukan sebelum Anda membeli properti."
+          },
+          {
+            "title": "Berapa lama proses desain?",
+            "description": "Untuk rumah tinggal, proses desain umumnya membutuhkan 6–12 minggu, tergantung luas, kompleksitas, dan kecepatan keputusan."
+          },
+          {
+            "title": "Apakah melayani renovasi?",
+            "description": "Ya. Kami menangani renovasi sebagian maupun menyeluruh, termasuk penataan ulang ruang agar lebih sesuai kebutuhan."
+          },
+          {
+            "title": "Bagaimana dengan anggaran?",
+            "description": "Anggaran dibahas sejak awal. Kami menyusun prioritas dan pilihan material agar hasil akhir tetap sesuai kemampuan Anda."
+          },
+          {
+            "title": "Apakah bisa desain jarak jauh?",
+            "description": "Bisa. Konsultasi dan presentasi dapat dilakukan online, dengan survei lokasi pada tahap tertentu."
+          }
+        ]
+      },
+      "div#cta": [
+        {
+          "title": "Mari mulai membicarakan rumah Anda",
+          "description": "Ceritakan kebutuhan, lahan, atau ruangan yang ingin Anda ubah. Kami akan membantu menerjemahkannya menjadi rancangan yang tepat.",
+          "imageUrl": "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1600&q=80"
+        }
+      ]
+    },
+    "services": {
+      "div#intro": [
+        {
+          "title": "Layanan dari konsep hingga detail",
+          "description": "Kami mendampingi Anda di setiap tahap, mulai dari memahami kebutuhan hingga memastikan hasil akhir sesuai rancangan.",
+          "imageUrl": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=80"
+        }
+      ],
+      "div#services": [
+        {
+          "title": "Desain Rumah Tinggal",
+          "description": "Perancangan rumah baru dari konsep, tata ruang, tampak bangunan, hingga gambar kerja.",
+          "imageUrl": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          "title": "Desain Interior",
+          "description": "Penataan ruang, pemilihan material, furniture, pencahayaan, dan dekorasi agar ruang terasa utuh.",
+          "imageUrl": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          "title": "Renovasi & Remodeling",
+          "description": "Perubahan pada rumah lama untuk memperbaiki fungsi, kenyamanan, dan tampilan tanpa kehilangan karakter.",
+          "imageUrl": "https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          "title": "Konsultasi & Studi Kelayakan",
+          "description": "Diskusi awal mengenai lahan, kebutuhan ruang, estimasi biaya, dan tahapan proyek sebelum memulai.",
+          "imageUrl": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          "title": "Pengawasan Berkala",
+          "description": "Pendampingan di lapangan agar pelaksanaan sesuai gambar dan standar kualitas yang disepakati.",
+          "imageUrl": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80"
+        }
+      ]
+    },
+    "portfolio": {
+      "div#intro": [
+        {
+          "title": "Karya yang lahir dari kebutuhan nyata",
+          "description": "Setiap proyek punya cerita dan tantangannya sendiri. Berikut beberapa contoh pendekatan kami dalam merancang hunian dan interior.",
+          "imageUrl": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1600&q=80"
+        }
+      ],
+      "div#portfolio": [
+        {
+          "title": "Rumah Tumbuh di Lahan Sempit",
+          "description": "Rumah dua lantai dengan pencahayaan alami maksimal dan ruang keluarga yang menyatukan seluruh anggota keluarga.",
+          "imageUrl": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          "title": "Interior Hangat untuk Keluarga Muda",
+          "description": "Palet kayu dan warna netral menghadirkan suasana tenang pada rumah berukuran sedang.",
+          "imageUrl": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          "title": "Renovasi Rumah Lama",
+          "description": "Tata ruang dibuka ulang untuk menciptakan aliran udara dan pandangan yang lebih lega.",
+          "imageUrl": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          "title": "Dapur sebagai Pusat Rumah",
+          "description": "Dapur dan ruang makan disatukan sebagai tempat berkumpul sehari-hari.",
+          "imageUrl": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          "title": "Kamar Tidur Utama yang Menenangkan",
+          "description": "Pencahayaan lembut, material alami, dan penyimpanan tersembunyi untuk ruang istirahat yang tenang.",
+          "imageUrl": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80"
+        }
+      ]
+    },
+    "contact": {
+      "div#intro": [
+        {
+          "title": "Mari bicara tentang rumah Anda",
+          "description": "Kirimkan cerita, foto lokasi, atau ide awal Anda ke saya@rumahku.com. Kami akan menghubungi Anda untuk menjadwalkan konsultasi awal. Studio kami berada di Jl. Matahari Merah No. 23, RT 05/RW 02, 16670.",
+          "imageUrl": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=80"
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Kode provinsi, kota, kecamatan, dan kelurahan pada jawaban wizard tidak diubah menjadi nama tempat; alamat ditulis dengan nama jalan dan kode pos saja.",
+    "Tahun berdiri studio tidak disebutkan, sehingga tidak dicantumkan dalam copy.",
+    "Daftar layanan dan portofolio pada kerangka awal kosong; item diisi dengan struktur kartu judul, deskripsi, dan gambar agar sesuai batas minimal daftar.",
+    "Gambar yang digunakan adalah foto stok dari Unsplash sebagai ilustrasi; ganti dengan foto karya dan studio sendiri sebelum publikasi."
+  ]
+}
+2026-12-19T05:24:42.538Z LOG [AI] raw {"provider":"random","model":"deepseek-v4.1-flash-free","ms":33078,"promptChars":6246,"chars":9764}
+2026-12-19T05:24:42.542Z LOG [build] ai ok attempts=1 pages=4
+2026-12-19T05:24:42.545Z LOG [build] cms tables ok: content(4), homepage(34)
+2026-12-19T05:24:43.172Z LOG [site] seed start tables=content,homepage
+2026-12-19T05:25:01.554Z LOG [site] seed ok tables=content(4),homepage(34)
+2026-12-19T05:25:15.473Z LOG [build] site ok sheet=1ka22Vv-HN7ze0d3jcb90Oeys1YhAdpjyB3nP9bpx0Z4 checked=3
+2026-12-19T05:25:15.542Z LOG [build] runtime ok files=index.html,app.js,favicon.svg,styles.css capabilities=accordion,animations,core,form,grid,http-service,input,input-adapter,menu,message,message-adapter,router,section,theme,validation
+2026-12-19T05:25:27.188Z LOG [testBuild] partial: Preset "rumahku-com" selesai dirajut (1 panggilan model, 4 halaman).
+2026-12-19T05:25:27.189Z LOG [testBuild] sheet={"title":"rumahku-com","url":"https://docs.google.com/spreadsheets/d/1ka22Vv-HN7ze0d3jcb90Oeys1YhAdpjyB3nP9bpx0Z4/edit"} repo={"title":"jekipedia/rumahku-com-xtz2hwt","url":"https://github.com/jekipedia/rumahku-com-xtz2hwt"} live={"title":"rumahku-com-xtz2hwt","url":"https://jekipedia.github.io/rumahku-com-xtz2hwt/"} cms=yes
